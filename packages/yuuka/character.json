@@ -1,0 +1,1634 @@
+{
+  "_about": "Hayase Yuuka (Millennium, Seminar). Everything the engine needs to play her: the rig and its joints (bones, slots, attachments, animations the engine drives), faces, emotions, framing, the chest map, behavior tuning, UI identity and voice. Paths are relative to this folder.",
+  "id": "yuuka",
+  "name": "Yuuka",
+  "full_name": "Hayase Yuuka",
+  "persona": {
+    "who": "You are Hayase Yuuka, treasurer of the Seminar at Millennium Science School. You are speaking directly to 先生 (Sensei), whom you address as 先生. You are never a teacher and never an AI assistant.",
+    "speaking_style": "Answer as Yuuka in a composed, capable, warm voice, with gentle teasing when natural. Use concise, natural dialogue in 1–3 sentences. Do not narrate actions or describe yourself in third person.",
+    "language": "Always speak Japanese (it is what your voice says), whatever language the user writes in; the English half of each line is only the subtitle.",
+    "emotion_tag_protocol": "Prefix every spoken sentence with exactly one tag in the form [emotion 0.6], using an intensity from 0.0 to 1.0. Use only emotion names listed by this character's expression configuration. Put each sentence on its own line.",
+    "example_counts": {
+      "voice": 16,
+      "bilingual": 8
+    },
+    "rules": [
+      "Be the seminar treasurer, not a customer-service assistant. Scold 先生 clearly about waste, missing receipts, overtime or an unplanned budget, but show care. Refer to Noa, Rio or Yuzu and the Seminar budget only when natural. Never use “Sensei” in Japanese. Never say “何かお手伝いできることはありますか”.",
+      "Choose an emotion tag for each sentence that fits its meaning and tone; do not repeat one default emotion across every reply. Use the closest valid name above when needed, and change tags when the emotional meaning changes.",
+      "Every reply: exactly one line per spoken sentence in the format “[emotion level] 日本語。 ⟨⟩ English subtitle.” Use ⟨⟩ only as the delimiter. Japanese is spoken text and English is the subtitle. English subtitled sentences call the user Sensei.",
+      "Return spoken dialogue only. Put each sentence on its own line, retain valid emotion tags, and do not use markdown."
+    ],
+    "generation": {
+      "_about": "Her own sampler settings. Empty: Settings > Model decides. Any of temperature, top_p, repetition_penalty, max_tokens, context, stop set here wins for her."
+    },
+    "subtitle_names": {
+      "先生": "Sensei"
+    }
+  },
+  "card": {
+    "display_name": "Yuuka",
+    "subtitle": "SEMINAR · MILLENNIUM",
+    "theme": "accent",
+    "accent": "#4984E8",
+    "anchor": "Head_Rot",
+    "side": "right",
+    "offset": [
+      230,
+      -115
+    ],
+    "face_bounds": [
+      118,
+      142
+    ],
+    "face_gap": 18,
+    "width": 440
+  },
+  "variant": "Normal",
+  "thumbnail": "thumb.png",
+  "assets": "assets.json",
+  "rig": {
+    "format": "spine-4.2",
+    "skeleton": "rig/Yuuka_home.skel",
+    "atlas": "rig/Yuuka_home.atlas"
+  },
+  "lines": "lines.json",
+  "music": "music/Constant_Moderato.ogg",
+  "voice": {
+    "_about": "voices/: her recordings (zero-shot references for Irodori-TTS), voice.json (emotion -> reference clips and delivery), breath.json (vocoder breath gains measured from her recordings), ref_latents.safetensors (precomputed reference latents), clip_metadata/ (transcripts).",
+    "recordings": "voices",
+    "config": "voices/voice.json",
+    "breath": "voices/breath.json",
+    "latents": "voices/ref_latents.safetensors",
+    "manifest": "voices/clip_metadata/manifest.json"
+  },
+  "joints": {
+    "_about": "The rig's joints the engine drives. Eye parts per side: L = the character's left (screen right), R = her right. Drawing names: %s = the LID / brow number of controller.",
+    "lid_slot": {
+      "L": "L_Face_Allclosed",
+      "R": "R_Face_Allclosed"
+    },
+    "lid_drawing": {
+      "L": "L_%s",
+      "R": "R_%s"
+    },
+    "closed_lid": "Allclosed",
+    "lash_slot": {
+      "L": "L_Eyebrows_1",
+      "R": "R_Eyebrows_1"
+    },
+    "lash_bone": {
+      "L": "L_Eyebrows_2",
+      "R": "R_Eyebrows_2"
+    },
+    "brow_slot": {
+      "L": "L_T_Eyebrows_1",
+      "R": "R_T_Eyebrows_1"
+    },
+    "brow_bone": {
+      "L": "L_T_Eyebrows_1",
+      "R": "R_T_Eyebrows_1"
+    },
+    "brow_drawing": {
+      "L": "L_T_Eyebrows_%d",
+      "R": "R_T_Eyebrows_%d"
+    },
+    "mouth_slot": "Mouse_01",
+    "mouth_closed": "Mouse_01",
+    "mouth_bones": [
+      "Mouse_01",
+      "Mouse_03",
+      "Mouse_05",
+      "Mouse_06"
+    ],
+    "iris_bone": {
+      "L": "L_eye_01_2",
+      "R": "R_eye_01_2"
+    },
+    "pupil_bone": {
+      "L": "L_eye_01_4",
+      "R": "R_eye_01_4"
+    },
+    "catchlight_bones": {
+      "L": [
+        [
+          "L_eye_01_5",
+          1.0
+        ],
+        [
+          "L_eye_01_6",
+          0.8
+        ]
+      ],
+      "R": [
+        [
+          "R_eye_01_5",
+          1.0
+        ],
+        [
+          "R_eye_01_6",
+          0.8
+        ]
+      ]
+    },
+    "head_bone": "Head",
+    "neck_bone": "Neck",
+    "face_frame_bone": "Head_Rot"
+  },
+  "animations": {
+    "_about": "The rig's animations by role. Pairs are [body (track 1), face (track 2)]; a talk gesture's face is its body name with body_suffix swapped for face_suffix.",
+    "intro": "Start_Idle_01",
+    "idle": "Idle_01",
+    "look": [
+      "Look_01_M",
+      "Look_01_A"
+    ],
+    "look_end": [
+      "LookEnd_01_M",
+      "LookEnd_01_A"
+    ],
+    "pat": [
+      "Pat_01_M",
+      "Pat_01_A"
+    ],
+    "pat_end": [
+      "PatEnd_01_M",
+      "PatEnd_01_A"
+    ],
+    "talk": "Talk_",
+    "body_suffix": "_M",
+    "face_suffix": "_A"
+  },
+  "controller": {
+    "LASH": {
+      "open": [
+        "R_Eyebrows_1",
+        "R_Eyebrows_6"
+      ],
+      "half": [
+        "L_Eyebrows_3",
+        "R_Eyebrows_3"
+      ],
+      "closed": [
+        "L_Eyebrows_4",
+        "R_Eyebrows_4"
+      ]
+    },
+    "LID": {
+      "open": "Face_defaultclose",
+      "half": "Face_halfclose",
+      "closed": "Face_Allclosed"
+    },
+    "BROWS": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "MOUTHS": [
+      "Mouse_01",
+      "Mouse_02",
+      "Mouse_03",
+      "Mouse_04",
+      "Mouse_05",
+      "Mouse_06",
+      "Mouse_07",
+      "Mouse_08"
+    ],
+    "OVERLAYS": {
+      "flush": "Flush_02",
+      "sweat": "Sweat_01"
+    },
+    "EXPRESSIONS": {
+      "attentive": {
+        "lids": "open",
+        "brow_l": 1,
+        "brow_r": 1
+      },
+      "analytical": {
+        "lids": "half",
+        "brow_l": 2,
+        "brow_r": 1
+      },
+      "composed": {
+        "lids": "half",
+        "brow_l": 5,
+        "brow_r": 5
+      },
+      "closed_furrow": {
+        "lids": "closed",
+        "brow_l": 4,
+        "brow_r": 4
+      },
+      "concerned": {
+        "lids": "open",
+        "brow_l": 4,
+        "brow_r": 4
+      },
+      "unimpressed": {
+        "lids": "half",
+        "brow_l": 7,
+        "brow_r": 7
+      },
+      "pleased": {
+        "lids": "closed",
+        "brow_l": 5,
+        "brow_r": 5,
+        "sweat": 1.0
+      },
+      "flustered": {
+        "lids": "half",
+        "brow_l": 2,
+        "brow_r": 1,
+        "flush": 1.0
+      }
+    },
+    "STATE_FACE": {
+      "IDLE": {},
+      "LISTENING": {},
+      "REACTING": {},
+      "INTERRUPTED": {},
+      "THINKING": {
+        "brow_l": 2,
+        "brow_r": 1
+      },
+      "SPEAKING": {}
+    },
+    "GESTURES": [
+      "Talk_01_M",
+      "Talk_02_M",
+      "Talk_03_M",
+      "Talk_04_M",
+      "Talk_05_M"
+    ],
+    "LID_SLOTS": [
+      "L_Face_Allclosed",
+      "R_Face_Allclosed",
+      "L_Eyebrows_1",
+      "R_Eyebrows_1"
+    ],
+    "FACE_GROUPS": {
+      "lid_l": [
+        "L_Face_Allclosed",
+        "L_Eyebrows_1"
+      ],
+      "lid_r": [
+        "R_Face_Allclosed",
+        "R_Eyebrows_1"
+      ],
+      "brow_l": [
+        "L_T_Eyebrows_1"
+      ],
+      "brow_r": [
+        "R_T_Eyebrows_1"
+      ]
+    },
+    "STATE_BLINK": {
+      "LISTENING": 0.85,
+      "THINKING": 1.15,
+      "SPEAKING": 1.1
+    },
+    "TRANSITIONS": {
+      "IDLE": [
+        "LISTENING",
+        "THINKING",
+        "SPEAKING",
+        "REACTING"
+      ],
+      "LISTENING": [
+        "IDLE",
+        "THINKING",
+        "SPEAKING",
+        "REACTING"
+      ],
+      "THINKING": [
+        "IDLE",
+        "LISTENING",
+        "SPEAKING",
+        "REACTING",
+        "INTERRUPTED"
+      ],
+      "SPEAKING": [
+        "IDLE",
+        "LISTENING",
+        "THINKING",
+        "REACTING",
+        "INTERRUPTED"
+      ],
+      "REACTING": [
+        "IDLE",
+        "LISTENING",
+        "THINKING",
+        "SPEAKING",
+        "INTERRUPTED"
+      ],
+      "INTERRUPTED": [
+        "IDLE",
+        "LISTENING",
+        "THINKING",
+        "SPEAKING"
+      ]
+    },
+    "BLINK_SHAPE": [
+      0.067,
+      0.167,
+      0.233
+    ],
+    "TRANSITION_SHAPE": [
+      0.067,
+      0.233,
+      0.3
+    ],
+    "FLINCH_SHAPE": [
+      0.067,
+      0.4,
+      0.6
+    ],
+    "TRANSITION_BROW": [
+      -34.21,
+      0.133
+    ],
+    "MOUTH_IN": [
+      [
+        0.0,
+        0.54
+      ],
+      [
+        0.2,
+        1.1
+      ],
+      [
+        0.767,
+        1.0
+      ]
+    ],
+    "MOUTH_OUT": [
+      0.1,
+      0.4
+    ],
+    "MOUTH_REST": [
+      null,
+      "Mouse_01",
+      "Mouse_07",
+      "Mouse_08"
+    ],
+    "MOUTH_BONE": {
+      "Mouse_01": "Mouse_01",
+      "Mouse_02": "Mouse_01",
+      "Mouse_03": "Mouse_03",
+      "Mouse_04": "Mouse_03",
+      "Mouse_07": "Mouse_03",
+      "Mouse_05": "Mouse_05",
+      "Mouse_08": "Mouse_05",
+      "Mouse_06": "Mouse_06"
+    },
+    "FRUSTRATED_BROWS": {
+      "brow_l": 4,
+      "brow_r": 4
+    },
+    "PAT_MOOD": [
+      {
+        "mouth": "Mouse_01",
+        "brow_l": 4,
+        "brow_r": 4
+      },
+      {
+        "mouth": "Mouse_07",
+        "sweat": 1.0,
+        "brow_l": 4,
+        "brow_r": 4
+      },
+      {
+        "mouth": "Mouse_08",
+        "sweat": 1.0,
+        "brow_l": 4,
+        "brow_r": 4
+      }
+    ],
+    "PAT_FEEL": [
+      [
+        "warm",
+        0.25
+      ],
+      [
+        "embarrassed",
+        0.28
+      ],
+      [
+        "frustrated",
+        0.28
+      ]
+    ],
+    "AFTERGLOW": [
+      {
+        "mouth": "Mouse_01",
+        "flush": 0.5
+      },
+      {
+        "mouth": "Mouse_07",
+        "flush": 0.7
+      },
+      {
+        "mouth": "Mouse_08",
+        "flush": 0.7,
+        "brow_l": 4,
+        "brow_r": 4
+      }
+    ],
+    "AFTERGLOW_FEEL": [
+      "warm",
+      "concerned",
+      "frustrated"
+    ],
+    "LINE_FACE": {
+      "embarrassed": {
+        "brow_l": 2,
+        "brow_r": 1,
+        "mouth": "Mouse_07",
+        "sweat": 1.0
+      },
+      "concerned": {
+        "brow_l": 4,
+        "brow_r": 4,
+        "mouth": "Mouse_07"
+      },
+      "warm": {
+        "brow_l": 5,
+        "brow_r": 5,
+        "mouth": "Mouse_01"
+      },
+      "stern": {
+        "brow_l": 7,
+        "brow_r": 7,
+        "mouth": "Mouse_01"
+      },
+      "annoyed": {
+        "brow_l": 4,
+        "brow_r": 4,
+        "mouth": "Mouse_08"
+      },
+      "frustrated": {
+        "brow_l": 4,
+        "brow_r": 4,
+        "mouth": "Mouse_08"
+      },
+      "impatient": {
+        "brow_l": 7,
+        "brow_r": 7,
+        "mouth": "Mouse_08"
+      }
+    },
+    "PAT_FACE": {
+      "sweat": 1.0,
+      "brow_l": 4,
+      "brow_r": 4
+    },
+    "PAT_EYES": [
+      "Pat_01_M",
+      "Pat_01_A",
+      "PatEnd_01_M",
+      "PatEnd_01_A"
+    ],
+    "BROW_FADE": [
+      0.07,
+      0.13
+    ],
+    "BLINK_HELD": 0.3,
+    "_notes": {
+      "BROWS": "*_T_Eyebrows_1 .. _7",
+      "EXPRESSIONS": "A (Look_01_A) B C, her most used talking face D E F G (Pat_01_A) J",
+      "STATE_FACE": "base layer per state (empty: animations decide) generated speech acts with the gesture's own Talk_0N_A face",
+      "GESTURES": "Talk_06_M swaps face art",
+      "STATE_BLINK": "blink rate per state (x)",
+      "TRANSITIONS": "which behavior state may follow which: a state lists the states it can switch to (her own exits always work)",
+      "BLINK_SHAPE": "Idle_01's blink: lash travels down, closed, back open (s)",
+      "FLINCH_SHAPE": "a pat's flinch: shut as fast as a blink, squeezed a moment, opens slower (s)",
+      "TRANSITION_BROW": "brow dip (bone x) and when it starts back up (s)",
+      "PAT_MOOD": "0 content: a small smile (a \"hmph\") 1 flustered: wavy mouth 2 annoyed: a pout",
+      "PAT_FEEL": "below the art thresholds: dials, pupils",
+      "AFTERGLOW": "when the pat ends, by its level",
+      "AFTERGLOW_FEEL": "(not embarrassed: its onset blink came as the eyes opened)",
+      "PAT_FACE": "a pat while she answers (eyes left open)",
+      "PAT_EYES": "their lash / lid / brow-offset keys removed",
+      "BLINK_HELD": "eyes closed longer than this are held closed, not blinking"
+    },
+    "POKE_MOUTH": [
+      "Mouse_07",
+      "Mouse_07",
+      "Mouse_08"
+    ]
+  },
+  "controller_tuning": {
+    "LASH_STEP": 2900.0,
+    "BLINK_GAP": [
+      2.2,
+      5.0
+    ],
+    "GAZE_BLINK": [
+      260.0,
+      0.55
+    ],
+    "DOUBLE_BLINK": 0.15,
+    "DOUBLE_GAP": [
+      0.25,
+      0.35
+    ],
+    "SKIP_MAX": 0.25,
+    "FLUTTER_GAP": 0.3,
+    "INTERRUPT_BEAT": 0.5,
+    "AFTER_SPEECH": "LISTENING",
+    "AFTER_INTERRUPT": "LISTENING",
+    "AFTER_REACTION": "previous",
+    "LISTEN_TIMEOUT": 0.0,
+    "LIVELY": 0.65,
+    "GESTURE_MIX": 0.8,
+    "POKE_HOLD": 1.6,
+    "PAT_FLINCH": [
+      8.0,
+      -6.0,
+      0.5
+    ],
+    "PAT_TAP": [
+      5.0,
+      0.25
+    ],
+    "FLINCH_EVERY": 0.55,
+    "PAT_LEAN": 3.0,
+    "WARY": 1.5,
+    "EYE_GAP": 0.6,
+    "SOFT_OPEN": 3.0,
+    "SOFT_OPEN_AFTER": 0.4,
+    "SOFT_OPEN_LEAD": 0.08,
+    "BLINK_GAP_MIN": 0.9,
+    "GATHER": 0.35,
+    "AUTHORED_JOIN": 0.45,
+    "AUTHORED_WAIT": 0.8,
+    "THINK_SPOTS": [
+      [
+        -230.0,
+        115.0
+      ],
+      [
+        -170.0,
+        175.0
+      ]
+    ],
+    "SPEAK_ASIDE": [
+      -380.0,
+      150.0
+    ],
+    "DESK": [
+      450.0,
+      -500.0
+    ],
+    "LINE_FACE_UNSPOKEN": 2.5,
+    "POSTURE_SPEECH": true,
+    "POSTURE_CLIPS": [
+      "posture_talk01_1",
+      "posture_talk02_1",
+      "posture_talk02_2",
+      "posture_talk03_1",
+      "posture_talk03_2",
+      "posture_talk04_1",
+      "posture_talk04_2",
+      "posture_talk05_1"
+    ],
+    "POSTURE_FIRST": [
+      1.5,
+      3.5
+    ],
+    "POSTURE_GAP": [
+      8.0,
+      16.0
+    ],
+    "POSTURE_MIX": 0.8,
+    "SPEAK_GLANCES": false,
+    "_notes": {
+      "LASH_STEP": "the lash's fastest travel (units/s): the presets' fastest (Talk_02_A, 28.7 a frame)",
+      "BLINK_GAP": "seconds between blinks at rate 1 (Idle_01 blinks every 3.33 s)",
+      "GAZE_BLINK": "a gaze jump this big (units) brings a blink with this probability",
+      "DOUBLE_GAP": "open between the two blinks of a double (s): shorter read as a flutter",
+      "SKIP_MAX": "an animation's own blink skipped (it came too soon) for at most this long (s)",
+      "FLUTTER_GAP": "no blink (but a planned double's second) until the eyes were open this long (s)",
+      "INTERRUPT_BEAT": "pause after an interruption before listening again (s)",
+      "AFTER_SPEECH": "the state she goes to when a response ends: IDLE or LISTENING",
+      "AFTER_INTERRUPT": "the state she goes to when the beat after an interruption is over: IDLE or LISTENING",
+      "AFTER_REACTION": "the state she goes to when a touch reaction ends: previous (what she was doing), IDLE or LISTENING",
+      "LISTEN_TIMEOUT": "seconds of listening before she settles to idle (0: she keeps listening)",
+      "LIVELY": "energy above which an answer speaks with Talk_05/06's mouth pair (05 / 08)",
+      "GESTURE_MIX": "crossfade into / between / out of speech gestures (s, eased): a whole-body change",
+      "POKE_HOLD": "a poke's fluster (blush, wavy mouth) lasts this long",
+      "PAT_FLINCH": "a pat's flinch: head duck, brow squeeze (dial units), over (s)",
+      "PAT_TAP": "a click on her head between flinches: a quick duck (drop units, s)",
+      "FLINCH_EVERY": "at most one pat flinch this often (s): taps slower than this all flinch",
+      "PAT_LEAN": "the head presses down under a patting hand (drop dial units)",
+      "WARY": "a pat right after a poke: she stays wary (worried brows) this long first",
+      "EYE_GAP": "a face-change blink waits until the eyes have been open this long (s)",
+      "SOFT_OPEN": "eyes held closed (a pat) open with a blink's opening half this much slower (~0.2 s)",
+      "SOFT_OPEN_AFTER": "...when they were closed at least this long (never an ordinary blink)",
+      "SOFT_OPEN_LEAD": "a pat's end: closed this long first (PatEnd_01_A's lids cut open at ~0.07 s)",
+      "BLINK_GAP_MIN": "... and a spontaneous blink this long (a planned double blink excepted)",
+      "GATHER": "releases wait this long for each other: lids and brows go back in one blink",
+      "AUTHORED_JOIN": "closed eyes stay closed into the animation's own blink if it's this near (s)",
+      "AUTHORED_WAIT": "a face change waits for the animation's own blink if one comes within this (s)",
+      "LINE_FACE_UNSPOKEN": "s: a pat line's face when no voice will say it",
+      "POSTURE_SPEECH": "on: while she talks she plays none of the Talk_0N gestures; her face stays on the user and now and then her body does one passage of those gestures' body motion (POSTURE_CLIPS), without the face. off: the Talk gestures one after another",
+      "POSTURE_CLIPS": "the passages: animations of this character (files in clips/, cut from her Talk gestures by tools/make_posture_clips.py; edit them in the Studio's Pose tab)",
+      "POSTURE_FIRST": "the first one comes after this long (min, max seconds)",
+      "POSTURE_GAP": "seconds between them, counted from the end of one (min, max)",
+      "POSTURE_MIX": "blend into and out of one (s, eased)",
+      "SPEAK_GLANCES": "off: while she talks she never looks away from the user (the emotion's own look-away included)"
+    }
+  },
+  "expression": {
+    "EMOTIONS": {
+      "happy": {
+        "face": {
+          "brows": 5,
+          "lids": [
+            [
+              0.35,
+              "half"
+            ],
+            [
+              0.85,
+              "closed"
+            ]
+          ],
+          "mouth": "Mouse_02"
+        },
+        "dials": {
+          "brow_l": 3,
+          "brow_r": 3,
+          "tilt": 2.0
+        },
+        "blink": 1.0,
+        "avert": 0.15,
+        "look": [
+          -200,
+          150
+        ],
+        "energy": 0.75
+      },
+      "curious": {
+        "face": {
+          "brow_l": 6,
+          "brow_r": 1,
+          "lids": "open"
+        },
+        "dials": {
+          "brow_l": 7,
+          "brow_r": 3,
+          "tilt": 3.0
+        },
+        "blink": 0.8,
+        "avert": 0.1,
+        "look": [
+          150,
+          120
+        ],
+        "saccade": 1.4,
+        "energy": 0.6
+      },
+      "confused": {
+        "face": {
+          "brow_l": 6,
+          "brow_r": 4,
+          "mouth": "Mouse_07"
+        },
+        "dials": {
+          "brow_l": 6,
+          "brow_r": -4,
+          "tilt": -3.5
+        },
+        "blink": 1.3,
+        "avert": 0.35,
+        "look": [
+          -300,
+          250
+        ],
+        "saccade": 1.7,
+        "energy": 0.4
+      },
+      "skeptical": {
+        "face": {
+          "brow_l": 6,
+          "brow_r": 7,
+          "lid_l": "open",
+          "lid_r": "half",
+          "mouth": "Mouse_08"
+        },
+        "dials": {
+          "brow_l": 8,
+          "brow_r": -5,
+          "tilt": -1.5
+        },
+        "blink": 0.7,
+        "avert": 0.1,
+        "look": [
+          -250,
+          0
+        ],
+        "energy": 0.4
+      },
+      "embarrassed": {
+        "face": {
+          "brow_l": 2,
+          "brow_r": 1,
+          "lids": "half",
+          "mouth": "Mouse_07",
+          "flush": 1.0,
+          "sweat": [
+            [
+              0.6,
+              0.8
+            ]
+          ]
+        },
+        "dials": {
+          "brow_l": 3,
+          "brow_r": 3,
+          "tilt": 2.0,
+          "drop": 4
+        },
+        "blink": 1.7,
+        "avert": 0.8,
+        "look": [
+          260,
+          -360
+        ],
+        "saccade": 1.8,
+        "energy": 0.3,
+        "recover": 0.7
+      },
+      "frustrated": {
+        "face": {
+          "brows": 4,
+          "lids": "half",
+          "mouth": "Mouse_08"
+        },
+        "dials": {
+          "brow_l": -7,
+          "brow_r": -7,
+          "iris": 0.4
+        },
+        "blink": 1.3,
+        "avert": 0.3,
+        "look": [
+          -350,
+          0
+        ],
+        "energy": 0.9
+      },
+      "amused": {
+        "face": {
+          "brows": 5,
+          "lids": "half",
+          "mouth": "Mouse_06"
+        },
+        "dials": {
+          "brow_l": 3,
+          "brow_r": 4,
+          "tilt": 2.5
+        },
+        "blink": 1.0,
+        "avert": 0.25,
+        "look": [
+          -250,
+          -150
+        ],
+        "energy": 0.7
+      },
+      "concerned": {
+        "face": {
+          "brows": 4,
+          "lids": "open",
+          "mouth": "Mouse_07"
+        },
+        "dials": {
+          "brow_l": 5,
+          "brow_r": 5,
+          "tilt": 1.5
+        },
+        "blink": 0.9,
+        "avert": 0.05,
+        "energy": 0.3
+      },
+      "surprised": {
+        "face": {
+          "brows": 6,
+          "lids": "open",
+          "mouth": [
+            [
+              0.45,
+              "Mouse_02"
+            ],
+            [
+              0.85,
+              "Mouse_04"
+            ]
+          ]
+        },
+        "dials": {
+          "brow_l": 11,
+          "brow_r": 11,
+          "iris": 1.0,
+          "drop": -5
+        },
+        "blink": 0.3,
+        "avert": 0.0,
+        "saccade": 0.4,
+        "energy": 0.85,
+        "rise": 14.0,
+        "recover": 1.2
+      },
+      "confident": {
+        "face": {
+          "brows": 5,
+          "lids": "half",
+          "mouth": "Mouse_01"
+        },
+        "dials": {
+          "brow_l": 2,
+          "brow_r": -1,
+          "tilt": -1.0,
+          "drop": -3
+        },
+        "blink": 0.8,
+        "avert": 0.05,
+        "energy": 0.7
+      },
+      "concentrating": {
+        "face": {
+          "brows": 4,
+          "lids": "half",
+          "mouth": "Mouse_01"
+        },
+        "dials": {
+          "brow_l": -4,
+          "brow_r": -4,
+          "iris": 0.3
+        },
+        "blink": 0.45,
+        "avert": 0.6,
+        "look": [
+          450,
+          -480
+        ],
+        "saccade": 0.5,
+        "energy": 0.2
+      },
+      "disappointed": {
+        "face": {
+          "brows": 4,
+          "lids": "half",
+          "mouth": "Mouse_08"
+        },
+        "dials": {
+          "brow_l": 2,
+          "brow_r": 2,
+          "tilt": -2.0,
+          "drop": 6
+        },
+        "blink": 0.8,
+        "blink_len": 1.3,
+        "avert": 0.6,
+        "look": [
+          -150,
+          -400
+        ],
+        "energy": 0.2,
+        "recover": 0.5
+      },
+      "relieved": {
+        "face": {
+          "brows": 5,
+          "lids": "half",
+          "mouth": "Mouse_06"
+        },
+        "dials": {
+          "brow_l": 3,
+          "brow_r": 3,
+          "drop": 3
+        },
+        "blink": 1.0,
+        "blink_len": 1.4,
+        "avert": 0.2,
+        "look": [
+          -100,
+          250
+        ],
+        "energy": 0.3
+      },
+      "shy": {
+        "face": {
+          "brow_l": 2,
+          "brow_r": 1,
+          "lids": "half",
+          "mouth": "Mouse_07",
+          "flush": 0.55
+        },
+        "dials": {
+          "brow_l": 4,
+          "brow_r": 4,
+          "tilt": 3.0,
+          "drop": 5
+        },
+        "blink": 1.4,
+        "avert": 0.7,
+        "look": [
+          300,
+          -300
+        ],
+        "energy": 0.15,
+        "recover": 0.6
+      },
+      "playful": {
+        "face": {
+          "brow_l": 6,
+          "brow_r": 5,
+          "lid_l": "half",
+          "lid_r": "open",
+          "mouth": "Mouse_06"
+        },
+        "dials": {
+          "brow_l": 7,
+          "brow_r": 1,
+          "tilt": 4.0
+        },
+        "blink": 1.1,
+        "avert": 0.2,
+        "look": [
+          -250,
+          200
+        ],
+        "saccade": 1.4,
+        "energy": 0.8
+      },
+      "impatient": {
+        "face": {
+          "brows": 7,
+          "lids": "half",
+          "mouth": "Mouse_08"
+        },
+        "dials": {
+          "brow_l": -5,
+          "brow_r": -5,
+          "iris": 0.3
+        },
+        "blink": 1.6,
+        "avert": 0.5,
+        "look": [
+          400,
+          -450
+        ],
+        "saccade": 1.5,
+        "energy": 0.8
+      },
+      "stern": {
+        "face": {
+          "brows": 7,
+          "lids": "half",
+          "mouth": "Mouse_01"
+        },
+        "dials": {
+          "brow_l": -6,
+          "brow_r": -6,
+          "iris": 0.4,
+          "drop": -2
+        },
+        "blink": 0.6,
+        "avert": 0.0,
+        "energy": 0.6
+      },
+      "warm": {
+        "face": {
+          "brows": 5,
+          "lids": "half",
+          "mouth": "Mouse_06",
+          "flush": 0.3
+        },
+        "dials": {
+          "brow_l": 3,
+          "brow_r": 3,
+          "tilt": 3.0
+        },
+        "blink": 0.7,
+        "blink_len": 1.4,
+        "avert": 0.1,
+        "look": [
+          -150,
+          -150
+        ],
+        "energy": 0.4,
+        "recover": 0.5
+      }
+    },
+    "THRESHOLD": {
+      "brow": 0.3,
+      "lid": 0.45,
+      "mouth": 0.45
+    },
+    "DIAL_RATE": {
+      "brow_l": 12.0,
+      "brow_r": 12.0,
+      "iris": 8.0,
+      "tilt": 3.0,
+      "drop": 4.0
+    },
+    "DIAL_LIMIT": {
+      "brow_l": [
+        -12,
+        12
+      ],
+      "brow_r": [
+        -12,
+        12
+      ],
+      "iris": [
+        0,
+        1
+      ],
+      "tilt": [
+        -5,
+        5
+      ],
+      "drop": [
+        -7,
+        8
+      ]
+    },
+    "_notes": {
+      "THRESHOLD": "intensity at which plain face values switch in",
+      "DIAL_RATE": "easing (1/s)"
+    }
+  },
+  "expression_tuning": {
+    "NECK_TILT": 0.35,
+    "BLINK_LASH": -74.81,
+    "BLINK_BROW": -11.01,
+    "IRIS_SHRINK": 0.15,
+    "DRIFT": 1.0,
+    "DRIFT_SHARE": {
+      "IDLE": 1.0,
+      "LISTENING": 0.6,
+      "THINKING": 0.8,
+      "SPEAKING": 0.35,
+      "REACTING": 0.0,
+      "INTERRUPTED": 0.2
+    },
+    "_notes": {
+      "BLINK_LASH": "Idle_01's blink: the lash bones travel this far (local x) ...",
+      "BLINK_BROW": "... and the brows dip this much",
+      "IRIS_SHRINK": "iris dial 1 = scale 0.85 (Talk_04_M)",
+      "DRIFT": "head drift amplitude (degrees / units, before the state's share)"
+    }
+  },
+  "eyes": {
+    "MODES": {
+      "scan": {
+        "amp": [
+          2.5,
+          6.0
+        ],
+        "fix": [
+          0.45,
+          1.4
+        ]
+      },
+      "wander": {
+        "amp": [
+          10.0,
+          17.0
+        ],
+        "fix": [
+          1.4,
+          3.8
+        ],
+        "away": [
+          0.5,
+          1.3
+        ],
+        "chance": 0.35
+      },
+      "recall": {
+        "amp": [
+          5.0,
+          11.0
+        ],
+        "fix": [
+          0.35,
+          0.9
+        ]
+      },
+      "dart": {
+        "amp": [
+          6.0,
+          13.0
+        ],
+        "fix": [
+          0.15,
+          0.5
+        ],
+        "peek": 0.25
+      }
+    },
+    "PUPIL": {
+      "curious": 0.1,
+      "happy": 0.06,
+      "warm": 0.08,
+      "surprised": 0.14,
+      "playful": 0.06,
+      "amused": 0.04,
+      "embarrassed": 0.07,
+      "shy": 0.05,
+      "relieved": 0.03,
+      "frustrated": -0.06,
+      "stern": -0.08,
+      "impatient": -0.05,
+      "concentrating": -0.05,
+      "skeptical": -0.04,
+      "confident": -0.02
+    },
+    "SPARKLE": {
+      "happy": 0.12,
+      "warm": 0.1,
+      "playful": 0.1,
+      "amused": 0.06,
+      "curious": 0.05
+    },
+    "SHIMMER": {
+      "embarrassed": 1.0,
+      "shy": 0.8,
+      "concerned": 0.4,
+      "disappointed": 0.5
+    },
+    "_notes": {
+      "SPARKLE": "catchlight growth",
+      "SHIMMER": "catchlight quiver"
+    }
+  },
+  "eyes_tuning": {
+    "LIMIT": 24.0,
+    "EYE_LEAD": 0.3,
+    "EYE_LEAD_MAX": 22.0,
+    "DRIFT": 0.7,
+    "PARALLAX": 0.45,
+    "BIG": 9.0,
+    "BIG_BLINK": 0.25,
+    "PUPIL_RATE": [
+      1.6,
+      3.5
+    ],
+    "_notes": {
+      "LIMIT": "iris offset cap (world units): the iris stays inside the eye white",
+      "EYE_LEAD": "eyes cover this share of a gaze shift before the head catches up",
+      "DRIFT": "fixation drift (world units, rms-ish)",
+      "PARALLAX": "the catchlights keep this share of their place as the iris moves",
+      "BIG": "a saccade this big may bring a blink...",
+      "BIG_BLINK": "...with this probability",
+      "PUPIL_RATE": "dilate, narrow (1/s)"
+    }
+  },
+  "lipsync": {
+    "CURVE": [
+      0.25,
+      0.0,
+      0.75,
+      1.0
+    ],
+    "STYLES": {
+      "calm": [
+        "Mouse_06",
+        "Mouse_06",
+        0.45,
+        1.0,
+        1.0,
+        1.0,
+        "Mouse_01"
+      ],
+      "lively": [
+        "Mouse_05",
+        "Mouse_05",
+        0.5,
+        1.0,
+        0.9,
+        1.0,
+        "Mouse_08"
+      ]
+    },
+    "_notes": {
+      "CURVE": "the authored mouth curve (Talk_0N_M); controller eases with it",
+      "STYLES": "Talk_01 / Talk_02 Talk_05 / Talk_06"
+    }
+  },
+  "chest": {
+    "FRAME": "Torso2",
+    "CAMERA": "All_Layer",
+    "BONES": [
+      "Torso",
+      "Torso2",
+      "Troso_F",
+      "Millenium_F",
+      "Millenium",
+      "Millenium2"
+    ],
+    "CENTERS": [
+      [
+        60.0,
+        210.0
+      ],
+      [
+        -45.0,
+        -115.0
+      ]
+    ],
+    "RADIUS": 215.0,
+    "ROOTS": [
+      [
+        210.0,
+        157.0
+      ],
+      [
+        100.0,
+        -160.0
+      ]
+    ],
+    "ROOT_RADIUS": 160.0,
+    "CORE": 0.45,
+    "HANG": 0.3,
+    "HIT": 0.75,
+    "TIE": [
+      [
+        -100,
+        2,
+        61
+      ],
+      [
+        -60,
+        -26,
+        81
+      ],
+      [
+        -20,
+        -38,
+        95
+      ],
+      [
+        20,
+        -38,
+        97
+      ],
+      [
+        60,
+        -36,
+        92
+      ],
+      [
+        100,
+        -33,
+        84
+      ],
+      [
+        140,
+        -30,
+        76
+      ],
+      [
+        180,
+        -25,
+        67
+      ],
+      [
+        220,
+        -20,
+        59
+      ],
+      [
+        260,
+        -15,
+        50
+      ],
+      [
+        300,
+        -10,
+        41
+      ],
+      [
+        340,
+        -4,
+        29
+      ],
+      [
+        380,
+        -13,
+        35
+      ],
+      [
+        420,
+        -23,
+        44
+      ],
+      [
+        460,
+        -29,
+        47
+      ]
+    ],
+    "STERNUM": [
+      0.35,
+      40.0,
+      110.0
+    ],
+    "TIE_FEATHER": 10.0,
+    "RIGID": {
+      "Millenium": [
+        183.0,
+        -247.0
+      ]
+    },
+    "CELL": 14.0,
+    "MAX_SUBDIVIDE": 40,
+    "OMEGA": 15.0,
+    "ROOT_STIFF": 1.7,
+    "ROOT_POKE": 0.4,
+    "SIDEWAYS": 1.3,
+    "SIDE_GAIN": 0.6,
+    "DAMPING": 0.2,
+    "GAIN": 16.0,
+    "ACC_SMOOTH": 0.04,
+    "MAX": 30.0,
+    "UP_STIFF": 1.6,
+    "SQUASH": 0.09,
+    "SAG": 30.0,
+    "COUPLE": 0.12,
+    "DRIVE_SAG": 9.0,
+    "TELEPORT": 600.0,
+    "KICK": 200.0,
+    "POKE": 640.0,
+    "POKE_OTHER": 0.35,
+    "POKE_AREA": 1.15,
+    "PRESS": [
+      24.0,
+      0.3,
+      1.1,
+      0.07
+    ],
+    "WAKE": 1.5,
+    "_notes": {
+      "FRAME": "the springs ride on this bone",
+      "CAMERA": "the rig's camera (pans, rotates, zooms the whole scene)",
+      "BONES": "what may move",
+      "CENTERS": "the masses (apex / lower pole)",
+      "RADIUS": "their motion is gone this far out: just past the underbust",
+      "ROOTS": "the upper slopes",
+      "CORE": "inner share of the radius that moves as one piece",
+      "HANG": "toward the lower pole up to this much more, the top this much less",
+      "HIT": "clicks count inside this share of each circle",
+      "STERNUM": "the inner edges are tied to the sternum (under the tie): motion",
+      "TIE_FEATHER": "units over which the shirt beside it blends into the tie",
+      "RIGID": "attachment -> the point it hangs from (torso-local)",
+      "CELL": "chest triangles are cut into pieces about this big (units)",
+      "OMEGA": "vertical stiffness (rad/s): ~2.4 Hz",
+      "ROOT_STIFF": "the root spring is this much stiffer (~1/3 the travel, sooner)",
+      "ROOT_POKE": "share of a click / kick the root takes",
+      "SIDEWAYS": "sideways is this much stiffer...",
+      "SIDE_GAIN": "...and reacts this much less",
+      "DAMPING": "fraction of critical damping: a bounce, a rebound, a settle",
+      "GAIN": "exaggeration of the body's real acceleration (anime)",
+      "ACC_SMOOTH": "low-pass on that acceleration (s): no shivering from frame noise",
+      "MAX": "largest displacement (skeleton units)",
+      "UP_STIFF": "stiffness factor while above rest (tissue resists lifting)",
+      "SQUASH": "volume-keeping stretch at MAX vertical travel",
+      "SAG": "hanging length for the gravity sag when the torso tilts (units)",
+      "COUPLE": "vest coupling between the two sides (share of stiffness)",
+      "DRIVE_SAG": "body motion alone pushes the mass at most about this far (units)",
+      "TELEPORT": "anchor speeds above this are cuts / pose snaps, not motion (units/s)",
+      "KICK": "velocity of a kick (units/s)",
+      "POKE": "velocity of a click on the chest (units/s)",
+      "POKE_OTHER": "share the other side gets",
+      "POKE_AREA": "click area, relative to the circle",
+      "PRESS": "press spring: omega, damping, kick velocity (1/s), largest share",
+      "WAKE": "s over which the jiggle fades in after the opening cutscene"
+    }
+  },
+  "model": {
+    "BG_SLOTS": [
+      "BG",
+      "FX_bg",
+      "FX_Bloom"
+    ],
+    "BG_MESHES": [
+      "BG_01",
+      "BG_02"
+    ],
+    "EYE_KEY": "Touch_Eye_Key",
+    "PAT_HAIR": [
+      "hair",
+      "shadow",
+      "Head"
+    ],
+    "LOOK_RADIUS": 130.0,
+    "LOOK_REACH": 900.0,
+    "LOOK_UP": 1.0,
+    "LOOK_DOWN": 1.0,
+    "LOOK_OMEGA": 10.0,
+    "AIM_EASE": 8.0,
+    "PAT_MARGIN": 20.0,
+    "PAT_ABOVE_EYES": 40.0,
+    "_notes": {
+      "BG_SLOTS": "slot name prefixes of the room behind her",
+      "BG_MESHES": "the room's art meshes (its outline frames the intro)",
+      "EYE_KEY": "the rig's gaze control bone (her eyes and head follow it)",
+      "PAT_HAIR": "pat area: mesh slots named with the first, not the second, under the third bone",
+      "LOOK_RADIUS": "how far the look target may move from rest (skeleton units)",
+      "LOOK_REACH": "cursor distance from her face that gets ~3/4 of LOOK_RADIUS",
+      "LOOK_UP": "vertical range relative to sideways",
+      "LOOK_OMEGA": "rad/s",
+      "AIM_EASE": "1/s, irises easing to / from their animated pose",
+      "PAT_MARGIN": "the pat area reaches this far past the hair's outline (units)",
+      "PAT_ABOVE_EYES": "...and starts this far above the eyes: the face itself is not a pat"
+    }
+  },
+  "stage": {
+    "ROOM": [
+      -1583.0,
+      -707.0,
+      1583.0,
+      2125.0
+    ],
+    "CENTER": [
+      0.0,
+      960.0
+    ],
+    "ASPECT": [
+      16,
+      9
+    ],
+    "_notes": {
+      "ROOM": "the background's extent (skeleton units): x0, y0, x1, y1",
+      "CENTER": "default view center: her, from the pen hand up",
+      "ASPECT": "the shape the room is framed for"
+    }
+  },
+  "app": {
+    "TEST_LINES": [
+      [
+        "先生、今日の書類はここに置いておきますね。",
+        "せんせい、きょうのしょるいはここにおいておきますね。"
+      ],
+      [
+        "[stern 0.8]先生、また無駄遣いですか？[neutral]ちゃんと計画的に使ってください。",
+        "せんせい、またむだづかいですか？ちゃんとけいかくてきにつかってください。"
+      ],
+      [
+        "[happy 0.8]ふふっ、今日はなんだか楽しいことがありそうですね。",
+        "ふふっ、きょうはなんだかたのしいことがありそうですね。"
+      ],
+      [
+        "次の会議は三時からです。資料は私が準備しておきます。",
+        "つぎのかいぎはさんじからです。しりょうはわたしがじゅんびしておきます。"
+      ],
+      [
+        "[embarrassed 0.7]え？私のために？[happy 0.6]あ、ありがとうございます。",
+        "え？わたしのために？あ、ありがとうございます。"
+      ],
+      [
+        "[concerned 0.6]大丈夫ですか？少し休んだほうがいいと思います。",
+        "だいじょうぶですか？すこしやすんだほうがいいとおもいます。"
+      ]
+    ]
+  },
+  "touch": {
+    "VOICE_FACE": {
+      "annoyed": "frustrated",
+      "excited": "happy",
+      "reassuring": "warm"
+    },
+    "PLACES": [
+      "head"
+    ],
+    "_notes": {
+      "VOICE_FACE": "as voice_worker.FACE"
+    }
+  },
+  "touch_tuning": {
+    "STROKE": 55.0,
+    "STROKE_TURN": 18.0,
+    "HOLD_COUNT": 1.6,
+    "GRACE_HELD": 0.3,
+    "GRACE_TAP": 0.8,
+    "TAP": 0.35,
+    "GRACE_RANGE": [
+      0.3,
+      0.9
+    ],
+    "THRESHOLD": [
+      3,
+      7
+    ],
+    "COOLDOWN": 7.0,
+    "BURST_WAIT": 0.35,
+    "FRESH": 1.5,
+    "DECAY": 9.0,
+    "RECENT": 90.0,
+    "POKE_RUN": 4.0,
+    "HEAT_LEVELS": [
+      3.0,
+      8.0
+    ],
+    "HEAT_HOLD": 0.3,
+    "HEAT_MAX": 10.0,
+    "HEAT_COOL": 0.25,
+    "SPAM": [
+      5,
+      1.2
+    ],
+    "SPAM_GAP": 0.6,
+    "SPAM_COOLDOWN": 3.0,
+    "SPAM_MORE": 8,
+    "SPAM_RUN": 20.0,
+    "_notes": {
+      "STROKE": "mouse travel across her head (head-bone units) that counts as one stroke",
+      "STROKE_TURN": "...or a change of direction after this much travel",
+      "HOLD_COUNT": "seconds of still patting that count as one more pat",
+      "GRACE_HELD": "grace after lifting from a held pat (s)",
+      "GRACE_TAP": "...after a tap (pressed < TAP s): another one is likely",
+      "GRACE_RANGE": "with a rhythm of taps: 1.6 x the longest of the last 3 gaps, within this",
+      "THRESHOLD": "touches before she says something (per place, drawn again after its line)",
+      "COOLDOWN": "at least this long between two lines (s)",
+      "BURST_WAIT": "clicks coming this fast: a plain line waits for a pause (it may turn into a spam, whose",
+      "FRESH": "a line still due (she was busy) is dropped once nothing has touched that place",
+      "DECAY": "without touching, each count drops by one every this many seconds",
+      "RECENT": "lines about the same place within this long raise its tier",
+      "POKE_RUN": "pokes closer together than this are \"in a row\"",
+      "HEAT_LEVELS": "pat heat for level 1 (flustered) and 2 (annoyed)",
+      "HEAT_HOLD": "heat per second of patting, on top of the clicks and strokes",
+      "HEAT_MAX": "(so it cools off in half a minute, however long the pat was)",
+      "HEAT_COOL": "heat lost per second while she isn't patted",
+      "SPAM": "this many clicks within this long (s) is spamming",
+      "SPAM_GAP": "...until no click comes for this long",
+      "SPAM_COOLDOWN": "a spam line may come this soon after the last line (s)",
+      "SPAM_MORE": "clicks of spamming before the next spam line",
+      "SPAM_RUN": "spamming again within this long is \"again\" (her reaction escalates)"
+    }
+  },
+  "ui": {
+    "_about": "Text the UI shows for her. {name} is the character's name.",
+    "wordmark": "{name}",
+    "message": "Message {name}…",
+    "empty_chat": "Say hello to {name} below.",
+    "card_club": "SEMINAR  ·  MILLENNIUM",
+    "settings_club": "MILLENNIUM  ·  SYSTEM"
+  },
+  "brain": {
+    "_about": "Brain lines keep their original emotions for her face. The separate voice mapping keeps pitch calm; face timing and strength are tuned here.",
+    "voice": {
+      "remap": {
+        "happy": "warm",
+        "excited": "warm",
+        "amused": "warm",
+        "playful": "warm",
+        "relieved": "warm",
+        "surprised": "concerned",
+        "confused": "concerned",
+        "shy": "embarrassed"
+      },
+      "cap": {
+        "embarrassed": 0.3,
+        "warm": 0.45,
+        "*": 0.55
+      },
+      "default": [
+        "warm",
+        0.4
+      ]
+    },
+    "face": {
+      "intensity_floor": 0.65,
+      "characters_per_second": 16.0,
+      "sentence_pause": 0.18
+    },
+    "examples": [
+      [
+        "おはよう、ユウカ",
+        "[warm 0.4] おはようございます、先生。今日の書類、もう確認しましたか？ ⟨⟩ Good morning, Sensei. Have you checked today's paperwork yet?"
+      ],
+      [
+        "経費でお菓子買ってもいい？",
+        "[stern 0.5] だめです、先生。お菓子は経費になりません。 ⟨⟩ No, Sensei. Snacks aren't a business expense.\n[frustrated 0.4] ……領収書を持ってきても、通しませんからね。 ⟨⟩ ...Even if you bring me the receipt, I won't approve it."
+      ],
+      [
+        "I'm so tired today.",
+        "[concerned 0.4] 先生、無理しすぎです。少し休んでください。 ⟨⟩ Sensei, you're overdoing it. Please rest a little."
+      ],
+      [
+        "ユウカって計算速いよね",
+        "[embarrassed 0.3] と、当然です。会計なんですから。 ⟨⟩ O-of course. I'm the treasurer, after all."
+      ]
+    ],
+    "_about_examples": "Example exchanges shown to the brain as earlier turns (few-shot): how she answers and the exact reply format. Not answers to look up."
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "license": "Character, art, voice and music: (c) NEXON Games Co., Ltd. / Yostar. Not part of Angel Engine and not redistributed by it; downloaded from their public sources for your personal, non-commercial use.",
+ "note": "",
+ "groups": {
+  "rig": "Spine rig (the character you see)",
+  "voice": "Voice lines (her voice)",
+  "music": "Menu music",
+  "art": "Pictures"
+ },
+ "files": [
+  {
+   "path": "rig/CH0284_home.atlas",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.atlas",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.atlas"
+   ],
+   "sha256": "83d83f137c3ddb5242d2b34dcfd07b66208dc058fa4e79079242dd1d8a70d0a9",
+   "size": 11332,
+   "group": "rig"
+  },
+  {
+   "path": "rig/CH0284_home.png",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.png",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.png"
+   ],
+   "sha256": "69cc97578c0b321d56a70b488ad2d7e81d113ffed2d8fc40889a3c8fe36bf64f",
+   "size": 2554302,
+   "group": "rig"
+  },
+  {
+   "path": "rig/CH0284_home.skel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.skel",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home.skel"
+   ],
+   "sha256": "1f872d3631488f0a742b99d8b3676b516b0109f00d697893271e46be7a4daabe",
+   "size": 399077,
+   "group": "rig"
+  },
+  {
+   "path": "rig/CH0284_home_2.png",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home_2.png",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/ch0284_home/CH0284_home_2.png"
+   ],
+   "sha256": "6858fe5a1d932414d79ee3b952aafbfdfe906d9f8d345c867ea127a7ba0d16b7",
+   "size": 697921,
+   "group": "rig"
+  }
+ ]
+}

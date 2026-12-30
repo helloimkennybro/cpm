@@ -1,0 +1,216 @@
+{
+ "_about": "Emotion -> voice for Irodori-TTS. refs: zero-shot reference clips (voices/Camellya_JA_<ref>.ogg): the lines whose kind says the emotion (a greeting is warm, a fallen line sad ...). NOT confirmed by listening: tune them in the Studio > Voice tab. They go first in the reference, topped up with her neutral clips to ~_ref_seconds so the voice stays hers. caption: Japanese delivery description (emotion only, never the voice itself).",
+ "_ref_seconds": 30.0,
+ "_clip_name": "Camellya_JA_%s.ogg",
+ "_warmup": "ずっと楽しみにしてたよ……私と貴方のゲームを。",
+ "sad": {
+  "refs": [
+   "Fallen_01",
+   "Fallen_02",
+   "Fallen_03"
+  ],
+  "caption": "悲しそうに、沈んだ声で、静かに話している。",
+  "emoji": null
+ },
+ "yandere": {
+  "refs": [
+   "Resonance_Liberation_02",
+   "Thoughts_IV",
+   "Resonance_Skill_07"
+  ],
+  "caption": "低く落ち着いた声で、微笑みを含んだまま、ぞっとするほど優しくささやくように話している。",
+  "emoji": null
+ },
+ "neutral": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": null,
+  "emoji": null
+ },
+ "happy": {
+  "refs": [
+   "Birthday_Wishes",
+   "Favorite_Food",
+   "Supply_Chest_01"
+  ],
+  "caption": "嬉しそうに、明るい声で話している。",
+  "emoji": null
+ },
+ "curious": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "興味津々な様子で、問いかけるように話している。",
+  "emoji": null
+ },
+ "confused": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "戸惑った様子で、困惑しながら話している。",
+  "emoji": null
+ },
+ "skeptical": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "疑わしげに、呆れたように話している。",
+  "emoji": null
+ },
+ "embarrassed": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "恥ずかしそうに、照れながら話している。",
+  "emoji": null
+ },
+ "frustrated": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "苛立った様子で、不満げに話している。",
+  "emoji": null
+ },
+ "amused": {
+  "refs": [
+   "About_Aalto",
+   "About_Encore",
+   "About_Jianxin"
+  ],
+  "caption": "くすくす笑いながら、面白がって話している。",
+  "emoji": null
+ },
+ "concerned": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "心配そうに、気遣うように話している。",
+  "emoji": null
+ },
+ "surprised": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "驚いた様子で、思わず声を上げて話している。",
+  "emoji": null
+ },
+ "confident": {
+  "refs": [
+   "Ideals",
+   "Join_Team_I",
+   "Join_Team_II"
+  ],
+  "caption": "自信ありげに、得意げに話している。",
+  "emoji": null
+ },
+ "concentrating": {
+  "refs": [
+   "Enemies_Near_01"
+  ],
+  "caption": "集中した様子で、落ち着いて淡々と話している。",
+  "emoji": null
+ },
+ "disappointed": {
+  "refs": [
+   "Disliked_Food"
+  ],
+  "caption": "がっかりした様子で、ため息まじりに話している。",
+  "emoji": null
+ },
+ "relieved": {
+  "refs": [
+   "Glider_01"
+  ],
+  "caption": "ほっとした様子で、安堵して話している。",
+  "emoji": null
+ },
+ "shy": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "自信なさげに、小さな声でおずおずと話している。",
+  "emoji": null
+ },
+ "playful": {
+  "refs": [
+   "Chat_I",
+   "Chat_II",
+   "Echo_Transform_01"
+  ],
+  "caption": "からかうように、いたずらっぽく話している。",
+  "emoji": null
+ },
+ "impatient": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "せかすように、早口で苛立ちながら話している。",
+  "emoji": null
+ },
+ "stern": {
+  "refs": [
+   "Intro_&_Outro_Skills_01",
+   "Intro_&_Outro_Skills_02",
+   "Intro_&_Outro_Skills_03"
+  ],
+  "caption": "厳しい口調で、きっぱりと叱るように話している。",
+  "emoji": null
+ },
+ "warm": {
+  "refs": [
+   "Ascension_I",
+   "Ascension_II",
+   "Ascension_III"
+  ],
+  "caption": "優しく、温かい声で話している。",
+  "emoji": null
+ },
+ "excited": {
+  "refs": [
+   "Echo_Summon_01",
+   "Resonance_Liberation_01",
+   "Resonance_Liberation_02"
+  ],
+  "caption": "わくわくした様子で、弾んだ声で生き生きと話している。",
+  "emoji": null
+ },
+ "annoyed": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "むっとした様子で、不機嫌そうに文句を言うように話している。",
+  "emoji": null
+ },
+ "reassuring": {
+  "refs": [
+   "Idle_I",
+   "Idle_II",
+   "Idle_III"
+  ],
+  "caption": "相手を安心させるように、穏やかに優しく話している。",
+  "emoji": null
+ }
+}

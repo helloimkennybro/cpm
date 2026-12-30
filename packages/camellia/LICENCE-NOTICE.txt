@@ -1,0 +1,12 @@
+Camellia (椿 / Camellya): Live2D model by shibutani (渋谷芒), free download on BOOTH ("11月椿.zip", published 2024-11-22).
+
+Creator's stated terms (from the BOOTH page, pasted by the project owner):
+  "this model is not allowed for streaming/monetization/resell by copyright"
+
+What that means for this project:
+  * Private use on one machine only. Do NOT stream it, monetize it, or resell it.
+  * It is NOT uploaded, packaged into a release, or hosted in the cpm repository. The page grants no redistribution rights,
+    so only the creator's own BOOTH page may distribute it. A catalog entry may only LINK to that page.
+  * The creator's name and page must stay credited wherever she is shown.
+
+Source: shibutani, BOOTH, "【Wuthering Waves live2d freemodel】Camellya椿【鳴潮live2dフリーモデル】".

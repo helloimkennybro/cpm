@@ -1,0 +1,22 @@
+{
+ "id": "camellia",
+ "name": "Camellia (椿)",
+ "variant": "Live2D",
+ "kind": "2d",
+ "rig_format": "cubism-moc3-v5",
+ "version": "1.0",
+ "summary": "Camellya from Wuthering Waves as a free Live2D model, with head tracking, physics and expressions.",
+ "author": "shibutani (渋谷芒)",
+ "license": "Free download from BOOTH. No streaming, monetization or resale. Not redistributed: the user downloads the zip with their own account.",
+ "redistribution": "none",
+ "linked_groups": [
+  "voice"
+ ],
+ "source_page": "",
+ "source": "The model is NOT in this repository. assets.json describes the BOOTH zip: its name and the sha256 of every file the engine unpacks from it. Her voice lines are public on the Wuthering Waves wiki: assets.json links them (nothing is hosted here) with the wiki's own sha1 and the file's sha256.",
+ "tags": [
+  "wuthering-waves",
+  "live2d",
+  "cubism"
+ ]
+}

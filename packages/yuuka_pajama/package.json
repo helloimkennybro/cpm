@@ -1,0 +1,21 @@
+{
+ "id": "yuuka_pajama",
+ "name": "Hayase Yuuka",
+ "variant": "Pajama",
+ "kind": "2d",
+ "rig_format": "spine-4.2",
+ "version": "1.0",
+ "summary": "Her home outfit: hoodie, the chicken bag, and her own opening. Needs the Normal package.",
+ "author": "Angel Engine",
+ "license": "Fan project. Character art, voice and music belong to Nexon Games / Yostar.",
+ "redistribution": "links",
+ "requires": [
+  "yuuka"
+ ],
+ "source": "Rig files are fetched by the asset downloader from the mirrors named in assets.json.",
+ "tags": [
+  "blue archive",
+  "spine",
+  "outfit"
+ ]
+}

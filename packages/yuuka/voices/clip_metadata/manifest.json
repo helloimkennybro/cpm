@@ -1,0 +1,1218 @@
+{
+ "Yuuka_Battle_BuffSelf_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.9,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_BuffSelf_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.989,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Buffed_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.02,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Buffed_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.95,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Covered_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.93,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Covered_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.928,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Damage_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.52,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Damage_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.622,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Damage_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.71,
+  "auto_flags": [
+   "short",
+   "clipped"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Damage_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.438,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Damage_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.7,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Damage_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.889,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Defense_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.76,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Defense_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.976,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_In_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.52,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_In_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.926,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_In_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.59,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_In_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.983,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Move_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.37,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Move_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.841,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Move_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.76,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Move_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.959,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Recovery_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.26,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Recovery_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.865,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Retire.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.59,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Retire.ogg.mp3"
+  ],
+  "auto_confidence": 0.966,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Shout_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.54,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Shout_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.92,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Shout_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.37,
+  "auto_flags": [
+   "short",
+   "clipped"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Shout_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.879,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Shout_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.46,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_Shout_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.641,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_TacticalAction_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 0.83,
+  "auto_flags": [
+   "short"
+  ],
+  "duplicates": [
+   "Yuuka_Battle_TacticalAction_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.97,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Victory_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.54,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Victory_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.936,
+  "auto_truncated": false
+ },
+ "Yuuka_Battle_Victory_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.64,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Battle_Victory_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.964,
+  "auto_truncated": false
+ },
+ "Yuuka_Cafe_Act_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 7.6,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Cafe_Act_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.955,
+  "auto_truncated": false
+ },
+ "Yuuka_Cafe_Act_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 5.24,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Cafe_Act_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.965,
+  "auto_truncated": false
+ },
+ "Yuuka_Cafe_monolog_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.54,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Cafe_monolog_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.903,
+  "auto_truncated": false
+ },
+ "Yuuka_Cafe_monolog_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.48,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Cafe_monolog_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.971,
+  "auto_truncated": false
+ },
+ "Yuuka_CommonSkill.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.66,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_CommonSkill.ogg.mp3"
+  ],
+  "auto_confidence": 0.987,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.23,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.986,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.04,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.96,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.14,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.984,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_Level_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.02,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_Level_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.963,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_Level_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.63,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_Level_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.888,
+  "auto_truncated": false
+ },
+ "Yuuka_ExSkill_Level_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.93,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExSkill_Level_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.963,
+  "auto_truncated": false
+ },
+ "Yuuka_ExWeapon_Get.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.7,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_ExWeapon_Get.ogg.mp3"
+  ],
+  "auto_confidence": 0.967,
+  "auto_truncated": false
+ },
+ "Yuuka_Formation_In_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.5,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Formation_In_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.987,
+  "auto_truncated": false
+ },
+ "Yuuka_Formation_In_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.42,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Formation_In_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.972,
+  "auto_truncated": false
+ },
+ "Yuuka_Formation_Select.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.0,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Formation_Select.ogg.mp3"
+  ],
+  "auto_confidence": 0.725,
+  "auto_truncated": false
+ },
+ "Yuuka_Gachaget.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 7.27,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Gachaget.ogg.mp3"
+  ],
+  "auto_confidence": 0.97,
+  "auto_truncated": false
+ },
+ "Yuuka_Growup_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.72,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Growup_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.978,
+  "auto_truncated": false
+ },
+ "Yuuka_Growup_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.05,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Growup_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.959,
+  "auto_truncated": false
+ },
+ "Yuuka_Growup_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.0,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Growup_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.985,
+  "auto_truncated": false
+ },
+ "Yuuka_Growup_4.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 7.15,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Growup_4.ogg.mp3"
+  ],
+  "auto_confidence": 0.943,
+  "auto_truncated": false
+ },
+ "Yuuka_Lobby_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 5.11,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Lobby_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.856,
+  "auto_truncated": false
+ },
+ "Yuuka_Lobby_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.52,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Lobby_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.958,
+  "auto_truncated": false
+ },
+ "Yuuka_Lobby_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.38,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Lobby_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.972,
+  "auto_truncated": false
+ },
+ "Yuuka_Lobby_4.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 11.24,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Lobby_4.ogg.mp3"
+  ],
+  "auto_confidence": 0.906,
+  "auto_truncated": false
+ },
+ "Yuuka_Lobby_5.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.42,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Lobby_5.ogg.mp3"
+  ],
+  "auto_confidence": 0.974,
+  "auto_truncated": false
+ },
+ "Yuuka_LogIn_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.02,
+  "auto_flags": [],
+  "duplicates": [],
+  "auto_confidence": 0.965,
+  "auto_truncated": false
+ },
+ "Yuuka_LogIn_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.89,
+  "auto_flags": [],
+  "duplicates": [],
+  "auto_confidence": 0.943,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_1_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.53,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_1_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.986,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_1_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.75,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_1_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.976,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_2_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 8.41,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_2_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.964,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_2_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.8,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_2_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.981,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_3_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 10.89,
+  "auto_flags": [
+   "long_silence"
+  ],
+  "duplicates": [
+   "Yuuka_MemorialLobby_3_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.974,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_3_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.63,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_3_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.902,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_4_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.56,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_4_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.835,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_4_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 8.56,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_4_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.894,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_4_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.04,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_4_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.947,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_5_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.25,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_5_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.879,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_5_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.38,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_5_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.88,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_6_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 5.23,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_6_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.958,
+  "auto_truncated": false
+ },
+ "Yuuka_MemorialLobby_6_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.92,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_MemorialLobby_6_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.896,
+  "auto_truncated": false
+ },
+ "Yuuka_Relationship_Up_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 7.7,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Relationship_Up_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.969,
+  "auto_truncated": false
+ },
+ "Yuuka_Relationship_Up_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 5.09,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Relationship_Up_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.968,
+  "auto_truncated": false
+ },
+ "Yuuka_Relationship_Up_3.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 7.61,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Relationship_Up_3.ogg.mp3"
+  ],
+  "auto_confidence": 0.989,
+  "auto_truncated": false
+ },
+ "Yuuka_Relationship_Up_4.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 5.64,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Relationship_Up_4.ogg.mp3"
+  ],
+  "auto_confidence": 0.946,
+  "auto_truncated": false
+ },
+ "Yuuka_Season_Birthday.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 10.48,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Season_Birthday.ogg.mp3"
+  ],
+  "auto_confidence": 0.937,
+  "auto_truncated": false
+ },
+ "Yuuka_Season_Birthday_Player.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 8.77,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Season_Birthday_Player.ogg.mp3"
+  ],
+  "auto_confidence": 0.928,
+  "auto_truncated": false
+ },
+ "Yuuka_Season_Halloween.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.99,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Season_Halloween.ogg.mp3"
+  ],
+  "auto_confidence": 0.971,
+  "auto_truncated": false
+ },
+ "Yuuka_Season_NewYear.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 6.16,
+  "auto_flags": [],
+  "duplicates": [],
+  "auto_confidence": 0.94,
+  "auto_truncated": false
+ },
+ "Yuuka_Season_Xmas.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 10.33,
+  "auto_flags": [
+   "long_silence"
+  ],
+  "duplicates": [
+   "Yuuka_Season_Xmas.ogg.mp3"
+  ],
+  "auto_confidence": 0.984,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_Defeat_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.28,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_Defeat_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.978,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_Defeat_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 2.87,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_Defeat_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.97,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_In_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.56,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_In_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.949,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_In_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 4.95,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_In_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.941,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_Victory_1.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.92,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_Victory_1.ogg.mp3"
+  ],
+  "auto_confidence": 0.964,
+  "auto_truncated": false
+ },
+ "Yuuka_Tactic_Victory_2.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 3.74,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Tactic_Victory_2.ogg.mp3"
+  ],
+  "auto_confidence": 0.91,
+  "auto_truncated": false
+ },
+ "Yuuka_Title.ogg": {
+  "transcript_ja": "",
+  "kana": "",
+  "romaji": "",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "duration": 1.1,
+  "auto_flags": [],
+  "duplicates": [
+   "Yuuka_Title.ogg.mp3"
+  ],
+  "auto_confidence": 0.966,
+  "auto_truncated": false
+ }
+}

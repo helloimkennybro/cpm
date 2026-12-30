@@ -1,0 +1,732 @@
+{
+ "Camellya_JA_About_Aalto.ogg": {
+  "title": "About Aalto",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 11.66,
+  "auto_flags": []
+ },
+ "Camellya_JA_About_Encore.ogg": {
+  "title": "About Encore",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 14.17,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_About_Jianxin.ogg": {
+  "title": "About Jianxin",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 9.57,
+  "auto_flags": []
+ },
+ "Camellya_JA_About_Jinhsi.ogg": {
+  "title": "About Jinhsi",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 17.39,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_About_Shorekeeper.ogg": {
+  "title": "About Shorekeeper",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 20.36,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Ascension_I.ogg": {
+  "title": "Ascension: I",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 6.02,
+  "auto_flags": []
+ },
+ "Camellya_JA_Ascension_II.ogg": {
+  "title": "Ascension: II",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 7.17,
+  "auto_flags": []
+ },
+ "Camellya_JA_Ascension_III.ogg": {
+  "title": "Ascension: III",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 6.28,
+  "auto_flags": []
+ },
+ "Camellya_JA_Ascension_IV.ogg": {
+  "title": "Ascension: IV",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 13.23,
+  "auto_flags": []
+ },
+ "Camellya_JA_Ascension_V.ogg": {
+  "title": "Ascension: V",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 10.82,
+  "auto_flags": []
+ },
+ "Camellya_JA_Birthday_Wishes.ogg": {
+  "title": "Birthday Wishes",
+  "emotion": "happy",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 31.29,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Chat_I.ogg": {
+  "title": "Chat: I",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 19.08,
+  "auto_flags": []
+ },
+ "Camellya_JA_Chat_II.ogg": {
+  "title": "Chat: II",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 39.19,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Disliked_Food.ogg": {
+  "title": "Disliked Food",
+  "emotion": "disappointed",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 7.81,
+  "auto_flags": []
+ },
+ "Camellya_JA_Echo_Summon_01.ogg": {
+  "title": "Echo Summon 1",
+  "emotion": "excited",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.55,
+  "auto_flags": []
+ },
+ "Camellya_JA_Echo_Transform_01.ogg": {
+  "title": "Echo Transform 1",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.86,
+  "auto_flags": []
+ },
+ "Camellya_JA_Enemies_Near_01.ogg": {
+  "title": "Enemies Near 1",
+  "emotion": "concentrating",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 3.07,
+  "auto_flags": []
+ },
+ "Camellya_JA_Fallen_01.ogg": {
+  "title": "Fallen 1",
+  "emotion": "sad",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.85,
+  "auto_flags": []
+ },
+ "Camellya_JA_Fallen_02.ogg": {
+  "title": "Fallen 2",
+  "emotion": "sad",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.73,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Fallen_03.ogg": {
+  "title": "Fallen 3",
+  "emotion": "sad",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.53,
+  "auto_flags": []
+ },
+ "Camellya_JA_Favorite_Food.ogg": {
+  "title": "Favorite Food",
+  "emotion": "happy",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 15.74,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Glider_01.ogg": {
+  "title": "Glider 1",
+  "emotion": "relieved",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.68,
+  "auto_flags": []
+ },
+ "Camellya_JA_Greeting.ogg": {
+  "title": "Greeting",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 11.25,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Hit_01.ogg": {
+  "title": "Hit 1",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.98,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Hit_02.ogg": {
+  "title": "Hit 2",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.41,
+  "auto_flags": []
+ },
+ "Camellya_JA_Hobby.ogg": {
+  "title": "Camellya's Hobby",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 12.31,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Ideals.ogg": {
+  "title": "Ideals",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 33.1,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Idle_I.ogg": {
+  "title": "Idle: I",
+  "emotion": "neutral",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 15.98,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Idle_II.ogg": {
+  "title": "Idle: II",
+  "emotion": "neutral",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 8.0,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Idle_III.ogg": {
+  "title": "Idle: III",
+  "emotion": "neutral",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 14.67,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Injured_01.ogg": {
+  "title": "Injured 1",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.62,
+  "auto_flags": []
+ },
+ "Camellya_JA_Injured_02.ogg": {
+  "title": "Injured 2",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.98,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Injured_03.ogg": {
+  "title": "Injured 3",
+  "emotion": "amused",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.43,
+  "auto_flags": []
+ },
+ "Camellya_JA_Intro_&_Outro_Skills_01.ogg": {
+  "title": "Intro & Outro Skills 1",
+  "emotion": "stern",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.18,
+  "auto_flags": []
+ },
+ "Camellya_JA_Intro_&_Outro_Skills_02.ogg": {
+  "title": "Intro & Outro Skills 2",
+  "emotion": "stern",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.23,
+  "auto_flags": []
+ },
+ "Camellya_JA_Intro_&_Outro_Skills_03.ogg": {
+  "title": "Intro & Outro Skills 3",
+  "emotion": "stern",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.39,
+  "auto_flags": []
+ },
+ "Camellya_JA_Join_Team_I.ogg": {
+  "title": "Join Team: I",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.75,
+  "auto_flags": []
+ },
+ "Camellya_JA_Join_Team_II.ogg": {
+  "title": "Join Team: II",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.35,
+  "auto_flags": []
+ },
+ "Camellya_JA_Join_Team_III.ogg": {
+  "title": "Join Team: III",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.63,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Liberation_01.ogg": {
+  "title": "Resonance Liberation 1",
+  "emotion": "excited",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.19,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Liberation_02.ogg": {
+  "title": "Resonance Liberation 2",
+  "emotion": "excited",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 2.28,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Liberation_03.ogg": {
+  "title": "Resonance Liberation 3",
+  "emotion": "excited",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 3.33,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Skill_01.ogg": {
+  "title": "Resonance Skill 1",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.83,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Resonance_Skill_02.ogg": {
+  "title": "Resonance Skill 2",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.98,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Resonance_Skill_03.ogg": {
+  "title": "Resonance Skill 3",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.26,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Skill_04.ogg": {
+  "title": "Resonance Skill 4",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.87,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Resonance_Skill_05.ogg": {
+  "title": "Resonance Skill 5",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 0.79,
+  "auto_flags": [
+   "short"
+  ]
+ },
+ "Camellya_JA_Resonance_Skill_06.ogg": {
+  "title": "Resonance Skill 6",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.04,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Skill_07.ogg": {
+  "title": "Resonance Skill 7",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.91,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Skill_08.ogg": {
+  "title": "Resonance Skill 8",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.47,
+  "auto_flags": []
+ },
+ "Camellya_JA_Resonance_Skill_09.ogg": {
+  "title": "Resonance Skill 9",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.64,
+  "auto_flags": []
+ },
+ "Camellya_JA_Self-Introduction.ogg": {
+  "title": "Self-Introduction",
+  "emotion": "confident",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 8.97,
+  "auto_flags": []
+ },
+ "Camellya_JA_Sensor_01.ogg": {
+  "title": "Sensor 1",
+  "emotion": "playful",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.33,
+  "auto_flags": []
+ },
+ "Camellya_JA_Supply_Chest_01.ogg": {
+  "title": "Supply Chest 1",
+  "emotion": "happy",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.26,
+  "auto_flags": []
+ },
+ "Camellya_JA_Supply_Chest_02.ogg": {
+  "title": "Supply Chest 2",
+  "emotion": "happy",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 1.33,
+  "auto_flags": []
+ },
+ "Camellya_JA_Supply_Chest_03.ogg": {
+  "title": "Supply Chest 3",
+  "emotion": "happy",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 3.25,
+  "auto_flags": []
+ },
+ "Camellya_JA_Thoughts_I.ogg": {
+  "title": "Thoughts: I",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 28.82,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Thoughts_II.ogg": {
+  "title": "Thoughts: II",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 30.56,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Thoughts_III.ogg": {
+  "title": "Thoughts: III",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 26.78,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Thoughts_IV.ogg": {
+  "title": "Thoughts: IV",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 22.51,
+  "auto_flags": []
+ },
+ "Camellya_JA_Thoughts_V.ogg": {
+  "title": "Thoughts: V",
+  "emotion": "warm",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 45.34,
+  "auto_flags": [
+   "long_silence"
+  ]
+ },
+ "Camellya_JA_Trouble.ogg": {
+  "title": "Camellya's Trouble",
+  "emotion": "",
+  "intensity": "",
+  "notes": "",
+  "verified": "",
+  "has_text": true,
+  "source": "https://wutheringwaves.fandom.com/wiki/Camellya/Voicelines/Japanese",
+  "duration": 16.86,
+  "auto_flags": [
+   "long_silence"
+  ]
+ }
+}

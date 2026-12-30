@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "license": "Model by shibutani (渋谷芒), free on BOOTH. Private use only: no streaming, monetization or resale. Not redistributed here.",
+  "note": "The model is not hosted here. Get the free zip from the creator's BOOTH page with your own account; the engine unpacks it from Downloads.",
+  "groups": {
+    "rig": "Live2D model (from BOOTH)",
+    "voice": "Her Japanese voice lines (the wiki page Camellya/Voicelines/Japanese)"
+  },
+  "manual": {
+    "name": "BOOTH (free, with your own account)",
+    "page": "",
+    "archive": "11月椿.zip",
+    "note": "Credit: shibutani (渋谷芒)"
+  },
+  "files": [
+    {
+      "path": "rig/椿.cdi3.json",
+      "from": "椿/椿.cdi3.json",
+      "sha256": "e1ff3cb9a65a5131f3337ca2e8884b3b7c24b1852527e63a12f95a67ca35f1c0",
+      "size": 13673,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.moc3",
+      "from": "椿/椿.moc3",
+      "sha256": "3e1891d16ff88020a5a91102f2e64251d39a39ec50b987a3a9b0b588db80dbfc",
+      "size": 6469824,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.model3.json",
+      "from": "椿/椿.model3.json",
+      "sha256": "1f43b3e704fdce6f8a536eb0b8bbe58fe013c8285e178b3b8e387fe963836ae4",
+      "size": 397,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.physics3.json",
+      "from": "椿/椿.physics3.json",
+      "sha256": "5e01113994d33ad80ac65ab7e834ba3c17780d38996e874c3c464e2ffe96178c",
+      "size": 56346,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.vtube.json",
+      "from": "椿/椿.vtube.json",
+      "sha256": "db5864aa2c8b73a4d91d7e1743586467435b0cd3a462f48e280b435d1c7b1307",
+      "size": 30177,
+      "group": "rig"
+    },
+    {
+      "path": "rig/motions/idle.motion3.json",
+      "from": "椿/motions/idle.motion3.json",
+      "sha256": "640efae6337eaccef33fafd68c7e1137fa89f900de4dd9cb7498fd4e77fe1b1c",
+      "size": 789,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.4096/texture_00.png",
+      "from": "椿/椿.4096/texture_00.png",
+      "sha256": "66cd557fd7eaaf2e73ad116c7a2c5f74078189bee548dcbc0851b09945cc2714",
+      "size": 2238995,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.4096/texture_01.png",
+      "from": "椿/椿.4096/texture_01.png",
+      "sha256": "833cbeb3af3c88cde031a0d94d00f482634d79284a88aa93bd706fb845669ae8",
+      "size": 2878295,
+      "group": "rig"
+    },
+    {
+      "path": "rig/椿.4096/texture_02.png",
+      "from": "椿/椿.4096/texture_02.png",
+      "sha256": "b77ef1d7737930fcad48450e13ea4419fe19d2577251ce4e7164a076065540af",
+      "size": 3257233,
+      "group": "rig"
+    },
+    {
+      "path": "rig/EXP3/哭.exp3.json",
+      "from": "椿/EXP3/哭.exp3.json",
+      "sha256": "975a763cd21c9a0d31335a6b8c4f416a9e9de23669d1f6e6ed5ae78fff12568a",
+      "size": 164,
+      "group": "rig"
+    },
+    {
+      "path": "rig/EXP3/爱心眼.exp3.json",
+      "from": "椿/EXP3/爱心眼.exp3.json",
+      "sha256": "73d3150f50ddef6a85035d1abd0a83eb0bd9094a79757cceb37d60b8ad06f886",
+      "size": 164,
+      "group": "rig"
+    },
+    {
+      "path": "rig/EXP3/眼高光消失.exp3.json",
+      "from": "椿/EXP3/眼高光消失.exp3.json",
+      "sha256": "0eb8a3fccb41ce84c422923e7a55cf8f902d52ade841c41765fdbb4fc1bf6834",
+      "size": 164,
+      "group": "rig"
+    },
+    {
+      "path": "rig/EXP3/脸红.exp3.json",
+      "from": "椿/EXP3/脸红.exp3.json",
+      "sha256": "4f526bca6c856bf626b154c76cb7d84f57debf00e7550aedcb49808082da8c59",
+      "size": 164,
+      "group": "rig"
+    },
+    {
+      "path": "rig/EXP3/黑脸.exp3.json",
+      "from": "椿/EXP3/黑脸.exp3.json",
+      "sha256": "9877eda043e59492a2fed4859cae31b5c1016b297ea4d135e1bb159014ee5f33",
+      "size": 164,
+      "group": "rig"
+    },
+    {
+      "path": "voices/Camellya_JA_About_Aalto.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/b/bd/Camellya_JA_About_Aalto.ogg/revision/latest?cb=20260725001431"
+      ],
+      "sha1": "653a87159c6e18c377d784cb67c42cd8c5150bcc",
+      "size": 191192,
+      "group": "voice",
+      "sha256": "17a78436b73ea2b33be208d599b551fc1cf2885837aee81ce9864c032445495e"
+    },
+    {
+      "path": "voices/Camellya_JA_About_Encore.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/6/60/Camellya_JA_About_Encore.ogg/revision/latest?cb=20260725001437"
+      ],
+      "sha1": "ee69628ef09ae8effd774c2eb236a5a3998366c2",
+      "size": 227929,
+      "group": "voice",
+      "sha256": "be3debae77fb2bfc212bb1c2d88ad69ec7e83e391df639924ffa852f87a8de9c"
+    },
+    {
+      "path": "voices/Camellya_JA_About_Jianxin.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/8/84/Camellya_JA_About_Jianxin.ogg/revision/latest?cb=20260725001441"
+      ],
+      "sha1": "ec0b193b58b2da7fbbcfb368b62718c02d97855f",
+      "size": 161995,
+      "group": "voice",
+      "sha256": "61bc10c41edd9360f266ac13743d6fee630197b4dc717628eaa213fa5ccfad71"
+    },
+    {
+      "path": "voices/Camellya_JA_About_Jinhsi.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/3e/Camellya_JA_About_Jinhsi.ogg/revision/latest?cb=20260725001447"
+      ],
+      "sha1": "0c94b7902f9740fecb57c3ce198bc7ed5890118a",
+      "size": 260214,
+      "group": "voice",
+      "sha256": "a3f8bcc9e70b7eb758c0f68b9b19403fc05efa652abc0e43268734081b84d10b"
+    },
+    {
+      "path": "voices/Camellya_JA_About_Shorekeeper.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/7e/Camellya_JA_About_Shorekeeper.ogg/revision/latest?cb=20260725001451"
+      ],
+      "sha1": "d64024eef5b8adb6e421afcd859c2336b6417633",
+      "size": 313333,
+      "group": "voice",
+      "sha256": "33137e4ca5e762c0ab93559e3f7cc6e985ec02e6839b07b6ab8f11e02c0c01a9"
+    },
+    {
+      "path": "voices/Camellya_JA_Ascension_I.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/5/53/Camellya_JA_Ascension_I.ogg/revision/latest?cb=20260725001456"
+      ],
+      "sha1": "e5c906cc905edb2ab51c99461ba2848f1e1a8f62",
+      "size": 117097,
+      "group": "voice",
+      "sha256": "4b6295ecf521e856667bea28091232bb39c51979133b55d5c5301f57e72e8bc3"
+    },
+    {
+      "path": "voices/Camellya_JA_Ascension_II.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/a/ae/Camellya_JA_Ascension_II.ogg/revision/latest?cb=20260725001504"
+      ],
+      "sha1": "cbe6fa7c2a5974096b22f2fe63375a870f483b04",
+      "size": 113916,
+      "group": "voice",
+      "sha256": "48c5921d5a525d1b687e866714ca9ffac1c4f83072892326551c22bbd161bff9"
+    },
+    {
+      "path": "voices/Camellya_JA_Ascension_III.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/1d/Camellya_JA_Ascension_III.ogg/revision/latest?cb=20260725001509"
+      ],
+      "sha1": "5a22bcda3894284daca97c3ec28bb626f8bf6da5",
+      "size": 113929,
+      "group": "voice",
+      "sha256": "7cad5d43035f349a59f659be9c2667ba40337b2f080173f32bdccfa88c2a8574"
+    },
+    {
+      "path": "voices/Camellya_JA_Ascension_IV.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/4/4b/Camellya_JA_Ascension_IV.ogg/revision/latest?cb=20260725001514"
+      ],
+      "sha1": "c8bf3917f25d93f6cc457ba673e4308e9aa997c3",
+      "size": 222935,
+      "group": "voice",
+      "sha256": "c16e48d7261fcb8d2d24546931ba5bdb0d228bdac593aca63369ee9afc58b73d"
+    },
+    {
+      "path": "voices/Camellya_JA_Ascension_V.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/a/a8/Camellya_JA_Ascension_V.ogg/revision/latest?cb=20260725001519"
+      ],
+      "sha1": "8639cc5bd4d0a15dfa64fd94954eaa9da4e0097e",
+      "size": 173510,
+      "group": "voice",
+      "sha256": "3453e041475c10cf7640dc31b2c39ccb19eeb203a93c4367d0ede92f17b288ad"
+    },
+    {
+      "path": "voices/Camellya_JA_Birthday_Wishes.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/1b/Camellya_JA_Birthday_Wishes.ogg/revision/latest?cb=20260725001524"
+      ],
+      "sha1": "bf9bc6efef624f42e0efc3f035ea6e00750d0563",
+      "size": 479203,
+      "group": "voice",
+      "sha256": "762e5756f722227d089ece8d40f61688bb72c3bd385898fa2957f6e85f21c2ba"
+    },
+    {
+      "path": "voices/Camellya_JA_Chat_I.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/72/Camellya_JA_Chat_I.ogg/revision/latest?cb=20260725001529"
+      ],
+      "sha1": "9f882458a7b77cb32eb44b53463df1ee223b6ef2",
+      "size": 302866,
+      "group": "voice",
+      "sha256": "d626d47b705ae088b10c111f5dc6cc6c1150b95fed091026e902a0a36c1c057e"
+    },
+    {
+      "path": "voices/Camellya_JA_Chat_II.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/e/ee/Camellya_JA_Chat_II.ogg/revision/latest?cb=20260725001534"
+      ],
+      "sha1": "256598a112eab0d7fe6d7d12e07eddf90d8f3f38",
+      "size": 619311,
+      "group": "voice",
+      "sha256": "5a3b451ed5bbe20f8b9dda9ffd51b02610d1fc2e8cf74b5590a4c2d045a11010"
+    },
+    {
+      "path": "voices/Camellya_JA_Disliked_Food.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/e/e7/Camellya_JA_Disliked_Food.ogg/revision/latest?cb=20260725001539"
+      ],
+      "sha1": "69629ec227f78b5604b84b03a561c2deaec97f49",
+      "size": 121951,
+      "group": "voice",
+      "sha256": "2cd3c7d002dad13178c1e8a38ccf56857e53c2ea75ef8cacd900543db5ceded1"
+    },
+    {
+      "path": "voices/Camellya_JA_Echo_Summon_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/7e/Camellya_JA_Echo_Summon_01.ogg/revision/latest?cb=20260725001544"
+      ],
+      "sha1": "f0a9532834b00c07198218c1d70ba3a1d403a4a5",
+      "size": 33195,
+      "group": "voice",
+      "sha256": "c87b156ad64d1dd646a003f916448e7f526f147c21f3d2359e6cb70f89ba270f"
+    },
+    {
+      "path": "voices/Camellya_JA_Echo_Transform_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/74/Camellya_JA_Echo_Transform_01.ogg/revision/latest?cb=20260725001549"
+      ],
+      "sha1": "3256b342fc462671ca402b7dd9f857d08bbb1fb8",
+      "size": 39793,
+      "group": "voice",
+      "sha256": "c636598615263e2433acdf78f8fc845a90e17acfdee4ec15c68e9e7637367e36"
+    },
+    {
+      "path": "voices/Camellya_JA_Enemies_Near_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/f/f6/Camellya_JA_Enemies_Near_01.ogg/revision/latest?cb=20260725001554"
+      ],
+      "sha1": "8e2d381df8b304b04020635432b2f7d27bb2c9e4",
+      "size": 51239,
+      "group": "voice",
+      "sha256": "d7af713b8d47f5c419cee39400c89f0f393ed8b2e44a52d1444e85050c92b7af"
+    },
+    {
+      "path": "voices/Camellya_JA_Fallen_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/d/db/Camellya_JA_Fallen_01.ogg/revision/latest?cb=20260725001559"
+      ],
+      "sha1": "d1ed0a93c8b8a4573de2247fd8c6e9704709f3d0",
+      "size": 52875,
+      "group": "voice",
+      "sha256": "6d7aea42384eef304da247cd5c437add717b4a277ee781b43468040b5b62696e"
+    },
+    {
+      "path": "voices/Camellya_JA_Fallen_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/7f/Camellya_JA_Fallen_02.ogg/revision/latest?cb=20260725001604"
+      ],
+      "sha1": "4fbd25897682d84fa44e08a8f9e33f3ce5c27842",
+      "size": 44064,
+      "group": "voice",
+      "sha256": "797fde618c7d4cf4b3f20e9b907a6a4c0d97001d5f8da0bf3c5db23a05f93f14"
+    },
+    {
+      "path": "voices/Camellya_JA_Fallen_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/2/2f/Camellya_JA_Fallen_03.ogg/revision/latest?cb=20260725001609"
+      ],
+      "sha1": "e46e40100bef1b50789505a89394fcb9f0fa2334",
+      "size": 55185,
+      "group": "voice",
+      "sha256": "8f8278a268e91d1c8092e1f5b0a2f03c6f881e459d342f3a0ddb28eb93fddf1b"
+    },
+    {
+      "path": "voices/Camellya_JA_Favorite_Food.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/18/Camellya_JA_Favorite_Food.ogg/revision/latest?cb=20260725001614"
+      ],
+      "sha1": "a3edef8d7c631ef505b6ccd050b9f2c9c9a68599",
+      "size": 240618,
+      "group": "voice",
+      "sha256": "dc50e5e4779682de10cb45b8935aadbf0f63b366cbb360e38db75780feb14efa"
+    },
+    {
+      "path": "voices/Camellya_JA_Glider_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/30/Camellya_JA_Glider_01.ogg/revision/latest?cb=20260725001619"
+      ],
+      "sha1": "3839a8ff5fc4f09c9dbc69cd7e98cbd7fe81cc4c",
+      "size": 37974,
+      "group": "voice",
+      "sha256": "396f684d41b575439e4187ad555bd72271527e73b93f3b67d033a7c8ba6411c5"
+    },
+    {
+      "path": "voices/Camellya_JA_Greeting.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/6/68/Camellya_JA_Greeting.ogg/revision/latest?cb=20260725001624"
+      ],
+      "sha1": "2e4f3373935d790c170ae37440445318aa4b2610",
+      "size": 167130,
+      "group": "voice",
+      "sha256": "d2382c5776b21c8d5a4c254f5f747646dd7270af60d40d537d05b3e36109e184"
+    },
+    {
+      "path": "voices/Camellya_JA_Hit_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/17/Camellya_JA_Hit_01.ogg/revision/latest?cb=20260725001629"
+      ],
+      "sha1": "97b81c78c8a9adfd86900043462149df57ed6696",
+      "size": 23266,
+      "group": "voice",
+      "sha256": "3fc2563925190ea7920f6e487f798efcd6ec72178d0aa0c3ee8bf5bf0202597f"
+    },
+    {
+      "path": "voices/Camellya_JA_Hit_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Camellya_JA_Hit_02.ogg/revision/latest?cb=20260725001634"
+      ],
+      "sha1": "a3055a10d0bfba1eb1d3aff0d8005904570d1f23",
+      "size": 44537,
+      "group": "voice",
+      "sha256": "053ed4e1d378ef4e35f25e5f405e08642cf3109883f392aa3dc2730507e91386"
+    },
+    {
+      "path": "voices/Camellya_JA_Hobby.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Camellya_JA_Hobby.ogg/revision/latest?cb=20260725001639"
+      ],
+      "sha1": "1f78a80e70706bdd906250627543a1a80e39732c",
+      "size": 195199,
+      "group": "voice",
+      "sha256": "6124690fbb0a7eda43245ae62ffe3701698891e88a913483a85f602af7046451"
+    },
+    {
+      "path": "voices/Camellya_JA_Ideals.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/c/cb/Camellya_JA_Ideals.ogg/revision/latest?cb=20260725001644"
+      ],
+      "sha1": "e05ab06fe602a7d373eaba4cfaf97251f4df396b",
+      "size": 580429,
+      "group": "voice",
+      "sha256": "7784b4a508cedf26176ff058e0aa1a2ad5183ef6d46e580db6e368b2f1f0d1e4"
+    },
+    {
+      "path": "voices/Camellya_JA_Idle_I.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/2/2d/Camellya_JA_Idle_I.ogg/revision/latest?cb=20260725001649"
+      ],
+      "sha1": "5b4293580ebb44e663220cc2391bc2c119734916",
+      "size": 187168,
+      "group": "voice",
+      "sha256": "949069a0e1311e11da0b9a1640063b924c9f4eb86497761dfe6755ca6573bca8"
+    },
+    {
+      "path": "voices/Camellya_JA_Idle_II.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/8/8d/Camellya_JA_Idle_II.ogg/revision/latest?cb=20260725001654"
+      ],
+      "sha1": "e306e983df4562d4486a5176586ee198e9623b52",
+      "size": 109264,
+      "group": "voice",
+      "sha256": "27fc56b7a2cabf1f11abf05ad9981d0d7f76a1e499d0417882deb592cb343022"
+    },
+    {
+      "path": "voices/Camellya_JA_Idle_III.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/14/Camellya_JA_Idle_III.ogg/revision/latest?cb=20260725001659"
+      ],
+      "sha1": "e9dea0edc3519331eb8f8470785af7aa6f8e63d3",
+      "size": 203611,
+      "group": "voice",
+      "sha256": "1d4f73a214506dc1b3ed67ed1cc57d344ba4dbeecee123ce95ae594f75e7a819"
+    },
+    {
+      "path": "voices/Camellya_JA_Injured_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/f/f1/Camellya_JA_Injured_01.ogg/revision/latest?cb=20260725001704"
+      ],
+      "sha1": "906f93ece4a72066b32e58f63909d08024a5cbc9",
+      "size": 30114,
+      "group": "voice",
+      "sha256": "3ab1fd6ec4ecef2f7010af6b2f5002095a72489713aa98fe8a080ef4cc9d5797"
+    },
+    {
+      "path": "voices/Camellya_JA_Injured_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/36/Camellya_JA_Injured_02.ogg/revision/latest?cb=20260725001709"
+      ],
+      "sha1": "7d2bf2fae40aac9789cddc2cf0310f5d0ca9511a",
+      "size": 21154,
+      "group": "voice",
+      "sha256": "9a4d9ef031bcc7e5eb59795b68dbe53c8befdb23ef0269d1032ac3ce4d4e028f"
+    },
+    {
+      "path": "voices/Camellya_JA_Injured_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/5/5e/Camellya_JA_Injured_03.ogg/revision/latest?cb=20260725001714"
+      ],
+      "sha1": "825952969bb3da86dab9cd46620cf8ff23bf95c2",
+      "size": 29014,
+      "group": "voice",
+      "sha256": "eb308a1126c211df6d01498e52c06f1c28fc4c5951224365dc3f01175a1af668"
+    },
+    {
+      "path": "voices/Camellya_JA_Intro_&_Outro_Skills_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/d/d8/Camellya_JA_Intro_%26_Outro_Skills_01.ogg/revision/latest?cb=20260726143559"
+      ],
+      "sha1": "066de37eaf10865adc35ce357d55c5bf2d6d2ae7",
+      "size": 28565,
+      "group": "voice",
+      "sha256": "35df435669fe14fc182df1c036faaffbf3485e8d72dacac98f3823ebb17180c2"
+    },
+    {
+      "path": "voices/Camellya_JA_Intro_&_Outro_Skills_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/0/06/Camellya_JA_Intro_%26_Outro_Skills_02.ogg/revision/latest?cb=20260726143604"
+      ],
+      "sha1": "872ad93c7a96211163da1576bf54f609b6049285",
+      "size": 26414,
+      "group": "voice",
+      "sha256": "5a806bc35ee6dde5db5c65a7ce2e65b4127cbb27af58cdd7ea7319e633bdef95"
+    },
+    {
+      "path": "voices/Camellya_JA_Intro_&_Outro_Skills_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/d/d4/Camellya_JA_Intro_%26_Outro_Skills_03.ogg/revision/latest?cb=20260726143609"
+      ],
+      "sha1": "431a76e849f06206e0728cf2643a8dd0399266da",
+      "size": 35559,
+      "group": "voice",
+      "sha256": "bca843f95e0e6044ab7f91a32ba4de6320408f2dfa29764057763a54972d6088"
+    },
+    {
+      "path": "voices/Camellya_JA_Join_Team_I.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/14/Camellya_JA_Join_Team_I.ogg/revision/latest?cb=20260725001734"
+      ],
+      "sha1": "540992133b929fb58745709dbcfab515a7022951",
+      "size": 36888,
+      "group": "voice",
+      "sha256": "873c1fab390949dbc314030fe63d1fc447dc85e726e0a14b48c62e9526593592"
+    },
+    {
+      "path": "voices/Camellya_JA_Join_Team_II.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Camellya_JA_Join_Team_II.ogg/revision/latest?cb=20260725001739"
+      ],
+      "sha1": "fd41f37b1906851d5ddb6c39b8d4b518320129ea",
+      "size": 39433,
+      "group": "voice",
+      "sha256": "5630c8c97c0a0328770bf971d32f6bc6abf6c7713c73a61aba96f9c2acf110c8"
+    },
+    {
+      "path": "voices/Camellya_JA_Join_Team_III.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/8/8a/Camellya_JA_Join_Team_III.ogg/revision/latest?cb=20260725001744"
+      ],
+      "sha1": "a1714d5a6c51a3d0e0c6c5c6d17f9cd1243ed62d",
+      "size": 37908,
+      "group": "voice",
+      "sha256": "d48529633127371d4e0c78f65ef50665878a4f14aaf89bc1ba3872df8dbbc226"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Liberation_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/0/08/Camellya_JA_Resonance_Liberation_01.ogg/revision/latest?cb=20260725001749"
+      ],
+      "sha1": "d536b9b6f1d1633a1ec50fd54434114368a69d84",
+      "size": 45062,
+      "group": "voice",
+      "sha256": "c6efd687257d408b5a4a114f464571d59f7da2a0f66f87e4e0cb9b20709e42f4"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Liberation_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/c/cc/Camellya_JA_Resonance_Liberation_02.ogg/revision/latest?cb=20260725001755"
+      ],
+      "sha1": "dcbc92abdfdc402e935a8d33eb6fd13af4634d39",
+      "size": 42046,
+      "group": "voice",
+      "sha256": "e9dc703ffdbdce4d48c6176445698279dde2384e6ad01759c0a2d87a271ad413"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Liberation_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/8/85/Camellya_JA_Resonance_Liberation_03.ogg/revision/latest?cb=20260725001759"
+      ],
+      "sha1": "fd9f6a2433d3959113d1bf5dea37e13777f13188",
+      "size": 65625,
+      "group": "voice",
+      "sha256": "5a56b91fe0aafd88f487e7a56a62e3b9f7c766f111d7572b3112b7a491d39384"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/b/b4/Camellya_JA_Resonance_Skill_01.ogg/revision/latest?cb=20260725001804"
+      ],
+      "sha1": "5a582aa7001d039d6e2cc0af0cd398a43d7c1cb2",
+      "size": 21264,
+      "group": "voice",
+      "sha256": "9b832937c65d534b2f30698ce49b58b90451f6e60f25ded6ceed9851e460671b"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/a/a7/Camellya_JA_Resonance_Skill_02.ogg/revision/latest?cb=20260725001809"
+      ],
+      "sha1": "661539700e4cf9b46e8f477ed86df8afe4d45a35",
+      "size": 22037,
+      "group": "voice",
+      "sha256": "8aed379ad120be3a3e01637095be7d5419b05f644478660fadd5a753b203d07e"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/8/82/Camellya_JA_Resonance_Skill_03.ogg/revision/latest?cb=20260725001814"
+      ],
+      "sha1": "b325c9631b722cb499745691ab0babb9fa9b21e5",
+      "size": 27606,
+      "group": "voice",
+      "sha256": "dd97bf9880dedc12f8012ddc9f2ab7bfde6804e47938997b5abf48bd28a0d159"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_04.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/33/Camellya_JA_Resonance_Skill_04.ogg/revision/latest?cb=20260725001819"
+      ],
+      "sha1": "c975e68f72164a7e46d8cf55d49aff63751d9c6f",
+      "size": 22778,
+      "group": "voice",
+      "sha256": "24569fa8529d89ac2928e263d4e14513fba609ca1a81ef2532f74d51d17f18ee"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_05.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/9/90/Camellya_JA_Resonance_Skill_05.ogg/revision/latest?cb=20260725001824"
+      ],
+      "sha1": "6ae88fac346fbbd63e2cfe94770969c61dd8e78b",
+      "size": 17704,
+      "group": "voice",
+      "sha256": "9f5f5a68b4841a4262b79d62f4afe1d4e50bcb27a14d823be79ca9802bdbf62f"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_06.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/5/5d/Camellya_JA_Resonance_Skill_06.ogg/revision/latest?cb=20260725001829"
+      ],
+      "sha1": "8c857a44723433d12e6a2223c2c522393d5cb5e4",
+      "size": 26791,
+      "group": "voice",
+      "sha256": "819294ef321fb5ecb356a80c28f830384db3f1ba7012510e602bb545ce3eae7f"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_07.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Camellya_JA_Resonance_Skill_07.ogg/revision/latest?cb=20260725001835"
+      ],
+      "sha1": "7fac9509885dd38e2525fd9135d5810d687d7d21",
+      "size": 40877,
+      "group": "voice",
+      "sha256": "acf70252f9a66b03680463b5aa8a27b4d5bf0997a0579f478c7426dcbc2867ff"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_08.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/a/a2/Camellya_JA_Resonance_Skill_08.ogg/revision/latest?cb=20260725001840"
+      ],
+      "sha1": "ff6e6b19180eca7ae9715409f75bf38092c423d9",
+      "size": 30887,
+      "group": "voice",
+      "sha256": "d9d69e58cdb27fb3059fbff8457113802e77ae0889be3932d56dc66b498ba28f"
+    },
+    {
+      "path": "voices/Camellya_JA_Resonance_Skill_09.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/4/46/Camellya_JA_Resonance_Skill_09.ogg/revision/latest?cb=20260725001844"
+      ],
+      "sha1": "d7a36fc7c655d8c772f68374aa56bca66134a810",
+      "size": 33969,
+      "group": "voice",
+      "sha256": "6c9067a6000289009d3c9c3cdce56b28581876114e831059098e9866f5d032a9"
+    },
+    {
+      "path": "voices/Camellya_JA_Self-Introduction.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/1/11/Camellya_JA_Self-Introduction.ogg/revision/latest?cb=20260725001850"
+      ],
+      "sha1": "3b644ca1554e012b08d695ca4170ac11ffb324d7",
+      "size": 122306,
+      "group": "voice",
+      "sha256": "de5827c5387fafc36463e29d8d9c52b76795e8d303bd6a43241ac5ae9db98b54"
+    },
+    {
+      "path": "voices/Camellya_JA_Sensor_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/35/Camellya_JA_Sensor_01.ogg/revision/latest?cb=20260725001855"
+      ],
+      "sha1": "c13d276d955838c64bbe727eff76bd7ffe994184",
+      "size": 30418,
+      "group": "voice",
+      "sha256": "f89163c37c5a463cd319e264b5072cb92782daa061491d525b216dd30fca65e4"
+    },
+    {
+      "path": "voices/Camellya_JA_Supply_Chest_01.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/c/c7/Camellya_JA_Supply_Chest_01.ogg/revision/latest?cb=20260725001937"
+      ],
+      "sha1": "5027e2b30a98d25e75437ebe71146ad408a627d0",
+      "size": 26096,
+      "group": "voice",
+      "sha256": "76c91478b4a95fedb11f9c05b3e610c48280e6b66bdf99e9294420b35e45a78a"
+    },
+    {
+      "path": "voices/Camellya_JA_Supply_Chest_02.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/7b/Camellya_JA_Supply_Chest_02.ogg/revision/latest?cb=20260725001939"
+      ],
+      "sha1": "01128015c5d782504266e0594d3cdc94dcb859ca",
+      "size": 25439,
+      "group": "voice",
+      "sha256": "4ec190b76fac8fbd428afebf03231b5cd6c6e8f4b3e5e2dec1c231e5bba1e00f"
+    },
+    {
+      "path": "voices/Camellya_JA_Supply_Chest_03.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/0/08/Camellya_JA_Supply_Chest_03.ogg/revision/latest?cb=20260725001944"
+      ],
+      "sha1": "789c0d9717aeddf29f5554adf4fa7899ef4523da",
+      "size": 49584,
+      "group": "voice",
+      "sha256": "bc520caa180ef7c0af0fb434b89cbaa8c5fd93df2987b330aa29e59df88db6e2"
+    },
+    {
+      "path": "voices/Camellya_JA_Thoughts_I.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/f/fb/Camellya_JA_Thoughts_I.ogg/revision/latest?cb=20260725001949"
+      ],
+      "sha1": "894530e9d01ff4a33d91ce3a38494cb3ac8c8888",
+      "size": 442708,
+      "group": "voice",
+      "sha256": "fdab5eec53a3c51766a47021162c1cd647aeefd02701ccda13ae357d26c51bbd"
+    },
+    {
+      "path": "voices/Camellya_JA_Thoughts_II.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/7/7f/Camellya_JA_Thoughts_II.ogg/revision/latest?cb=20260725001954"
+      ],
+      "sha1": "56c2ded5cce52b1363573dc5a0a229b29e5af68f",
+      "size": 484529,
+      "group": "voice",
+      "sha256": "5ee8d0079b388c8b3533a270f9a5fa29b74e8298bca9dbad0ae7c548337883c1"
+    },
+    {
+      "path": "voices/Camellya_JA_Thoughts_III.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/d/d0/Camellya_JA_Thoughts_III.ogg/revision/latest?cb=20260725001959"
+      ],
+      "sha1": "62b2eeb340fbc052ad576909a056772167ce7986",
+      "size": 402652,
+      "group": "voice",
+      "sha256": "95da0499ca7f61b1a23b03fe74febfb3cf891f5a00831fee2990cd8220e30e38"
+    },
+    {
+      "path": "voices/Camellya_JA_Thoughts_IV.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/9/93/Camellya_JA_Thoughts_IV.ogg/revision/latest?cb=20260725002004"
+      ],
+      "sha1": "79ee3d903f9230489e363070961e12d5702a062b",
+      "size": 341446,
+      "group": "voice",
+      "sha256": "aacb1eed54e37729625e39b72824b23530d683f8858d6e68fc4734ad93786882"
+    },
+    {
+      "path": "voices/Camellya_JA_Thoughts_V.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/3/3d/Camellya_JA_Thoughts_V.ogg/revision/latest?cb=20260725002009"
+      ],
+      "sha1": "42f2f652e502cb73621cbe05dbf6b19a1e1ad97a",
+      "size": 651587,
+      "group": "voice",
+      "sha256": "69efa2f02d184eea6c9101354adc9d369f124453afd8c48b8b9d09a4a6dc4bba"
+    },
+    {
+      "path": "voices/Camellya_JA_Trouble.ogg",
+      "urls": [
+        "https://static.wikia.nocookie.net/wutheringwaves/images/5/54/Camellya_JA_Trouble.ogg/revision/latest?cb=20260725002014"
+      ],
+      "sha1": "b14ba8d03ae34a0c266187736e926c7ff3c187f1",
+      "size": 248216,
+      "group": "voice",
+      "sha256": "4cae973a2067bc183ffb13135d76dc4db0cf90cb1d0d4f3408b280114790268f"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "_about": "Emotion -> voice for Irodori-TTS. refs: zero-shot reference clips (assets/audio/clips, Yuuka_<ref>.ogg), her most audibly emotional lines for each emotion, picked earlier from transcripts + measurements (not yet confirmed by listening). They go first in the reference, topped up with her clean clips to ~_ref_seconds so the voice stays hers. caption: Japanese delivery description (emotion only, never the voice itself). emoji: Irodori's style emoji, put at the start of each sentence. Intensity: < 0.35 = caption softened with 少し, no emoji, no emotion clips; 0.35-0.75 = caption + emoji + emotion clips; > 0.75 = also 'とても' and the emoji doubled. Step 3 (output/eval/step3_refs): the style emoji is off for confused, curious, amused, skeptical, disappointed, excited and surprised - at intensity 0.9 it made Irodori add a stray ん/ああ/あっ or a laugh before or inside 19% of their sentences (0% without it, 182 takes each); the old value is kept as emoji_removed_step3.",
+ "_ref_seconds": 30.0,
+ "_clip_name": "Yuuka_%s.ogg",
+ "_warmup": "先生、おはようございます。",
+ "neutral": {
+  "refs": [
+   "Battle_In_2",
+   "Gachaget",
+   "Growup_3"
+  ],
+  "caption": null,
+  "emoji": null
+ },
+ "happy": {
+  "refs": [
+   "ExWeapon_Get",
+   "Tactic_Victory_1"
+  ],
+  "caption": "嬉しそうに、明るい声で話している。",
+  "emoji": "😊"
+ },
+ "curious": {
+  "refs": [
+   "Cafe_monolog_1"
+  ],
+  "caption": "興味津々な様子で、問いかけるように話している。",
+  "emoji": null,
+  "emoji_removed_step3": "🤔"
+ },
+ "confused": {
+  "refs": [
+   "Relationship_Up_2",
+   "Growup_4"
+  ],
+  "caption": "戸惑った様子で、困惑しながら話している。",
+  "emoji": null,
+  "emoji_removed_step3": "🤔"
+ },
+ "skeptical": {
+  "refs": [
+   "MemorialLobby_3_2"
+  ],
+  "caption": "疑わしげに、呆れたように話している。",
+  "emoji": null,
+  "emoji_removed_step3": "🙄"
+ },
+ "embarrassed": {
+  "refs": [
+   "MemorialLobby_5_2",
+   "Lobby_4"
+  ],
+  "caption": "恥ずかしそうに、照れながら話している。",
+  "emoji": "🫣"
+ },
+ "frustrated": {
+  "refs": [
+   "MemorialLobby_4_2",
+   "MemorialLobby_4_1"
+  ],
+  "caption": "苛立った様子で、不満げに話している。",
+  "emoji": "😠"
+ },
+ "amused": {
+  "refs": [
+   "Formation_Select"
+  ],
+  "caption": "くすくす笑いながら、面白がって話している。",
+  "emoji": null,
+  "emoji_removed_step3": "🤭"
+ },
+ "concerned": {
+  "refs": [
+   "Lobby_1",
+   "Cafe_monolog_2"
+  ],
+  "caption": "心配そうに、気遣うように話している。",
+  "emoji": "😟"
+ },
+ "surprised": {
+  "refs": [
+   "LogIn_2",
+   "MemorialLobby_5_1"
+  ],
+  "caption": "驚いた様子で、思わず声を上げて話している。",
+  "emoji": null,
+  "emoji_removed_step3": "😲"
+ },
+ "confident": {
+  "refs": [
+   "CommonSkill",
+   "ExSkill_Level_3"
+  ],
+  "caption": "自信ありげに、得意げに話している。",
+  "emoji": "😎"
+ },
+ "concentrating": {
+  "refs": [
+   "Tactic_In_2"
+  ],
+  "caption": "集中した様子で、落ち着いて淡々と話している。",
+  "emoji": null
+ },
+ "disappointed": {
+  "refs": [
+   "Tactic_Defeat_1",
+   "Tactic_Defeat_2"
+  ],
+  "caption": "がっかりした様子で、ため息まじりに話している。",
+  "emoji": null,
+  "emoji_removed_step3": "😮‍💨"
+ },
+ "relieved": {
+  "refs": [
+   "Battle_Recovery_1",
+   "Relationship_Up_1"
+  ],
+  "caption": "ほっとした様子で、安堵して話している。",
+  "emoji": "😌"
+ },
+ "shy": {
+  "refs": [
+   "Relationship_Up_4",
+   "Lobby_3"
+  ],
+  "caption": "自信なさげに、小さな声でおずおずと話している。",
+  "emoji": "🥺"
+ },
+ "playful": {
+  "refs": [
+   "LogIn_2",
+   "Season_Birthday"
+  ],
+  "caption": "からかうように、いたずらっぽく話している。",
+  "emoji": "😏"
+ },
+ "impatient": {
+  "refs": [
+   "MemorialLobby_6_1",
+   "MemorialLobby_2_2"
+  ],
+  "caption": "せかすように、早口で苛立ちながら話している。",
+  "emoji": "⏩"
+ },
+ "stern": {
+  "refs": [
+   "MemorialLobby_4_3",
+   "MemorialLobby_1_1"
+  ],
+  "caption": "厳しい口調で、きっぱりと叱るように話している。",
+  "emoji": "💪"
+ },
+ "warm": {
+  "refs": [
+   "Season_Xmas",
+   "Relationship_Up_3"
+  ],
+  "caption": "優しく、温かい声で話している。",
+  "emoji": "🫶"
+ },
+ "excited": {
+  "refs": [
+   "LogIn_1",
+   "Growup_1"
+  ],
+  "caption": "わくわくした様子で、弾んだ声で生き生きと話している。",
+  "emoji": null,
+  "emoji_removed_step3": "😆"
+ },
+ "annoyed": {
+  "refs": [
+   "MemorialLobby_1_2",
+   "MemorialLobby_6_2"
+  ],
+  "caption": "むっとした様子で、不機嫌そうに文句を言うように話している。",
+  "emoji": "😠"
+ },
+ "reassuring": {
+  "refs": [
+   "Cafe_Act_1",
+   "Season_NewYear"
+  ],
+  "caption": "相手を安心させるように、穏やかに優しく話している。",
+  "emoji": "😌"
+ }
+}

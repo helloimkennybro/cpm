@@ -1,0 +1,38 @@
+{
+ "_about": "Vocoder breath restoration (engine/runtime/breath.py). Gains measured from her real clips: sqrt(fraction * missing high-band energy) per band; finetune/vocoder_breath.py, 2026-12-03.",
+ "bands": [
+  [
+   3000,
+   4000
+  ],
+  [
+   4000,
+   5500
+  ],
+  [
+   5500,
+   7000
+  ],
+  [
+   7000,
+   9000
+  ],
+  [
+   9000,
+   12000
+  ],
+  [
+   12000,
+   16000
+  ]
+ ],
+ "gains": [
+  0.23135143257991284,
+  0.3473071304412262,
+  0.3929186523875812,
+  0.3868164167301182,
+  0.36981011362316907,
+  0.25204584958496246
+ ],
+ "fraction": 0.15
+}

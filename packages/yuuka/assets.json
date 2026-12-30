@@ -1,0 +1,813 @@
+{
+ "version": 1,
+ "license": "Character, art, voice and music: (c) NEXON Games Co., Ltd. / Yostar. Not part of Angel Engine and not redistributed by it; downloaded from their public sources for your personal, non-commercial use.",
+ "note": "",
+ "groups": {
+  "rig": "Spine rig (the character you see)",
+  "voice": "Voice lines (her voice)",
+  "music": "Menu music",
+  "art": "Pictures"
+ },
+ "files": [
+  {
+   "path": "music/Constant_Moderato.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/5/5b/Constant_Moderato.ogg/revision/latest?cb=20210309190234"
+   ],
+   "sha256": "039ddb58134a47ec1503554a0bdb2fb179df6a155cf04a60720b6892fde3b55c",
+   "size": 2166364,
+   "group": "music",
+   "sha1": "399062648ff55c997c58c035544a228cf1ca7345"
+  },
+  {
+   "path": "rig/Yuuka_home.atlas",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.atlas",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.atlas"
+   ],
+   "sha256": "d0eec3c25ec1fbd8896961aaf0d888463fa28acf66ddb59bbf147e6009dbfd28",
+   "size": 20672,
+   "group": "rig"
+  },
+  {
+   "path": "rig/Yuuka_home.png",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.png",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.png"
+   ],
+   "sha256": "fbf046d037d83acb984da669b7d6f68b53c3a83c257b19b48a10eab5aaa1b862",
+   "size": 3106608,
+   "group": "rig"
+  },
+  {
+   "path": "rig/Yuuka_home.skel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.skel",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home.skel"
+   ],
+   "sha256": "e61559ccf1846cdb79c50a45a2d203c2a9ec646a2e72c6b565ff878adf7d243f",
+   "size": 391554,
+   "group": "rig"
+  },
+  {
+   "path": "rig/Yuuka_home2.png",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/SunsetMkt/blue-archive-spine-production@427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home2.png",
+    "https://raw.githubusercontent.com/SunsetMkt/blue-archive-spine-production/427f96368c397bffae64be45afeaf383502c049c/assets/spine/yuuka_home/Yuuka_home2.png"
+   ],
+   "sha256": "11fd826668938ddcb84b2e09c41153b71a250f83c8fff0483fd0fd490a00099d",
+   "size": 1731562,
+   "group": "rig"
+  },
+  {
+   "path": "voices/Yuuka_Battle_BuffSelf_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/d0/Yuuka_Battle_BuffSelf_1.ogg/revision/latest?cb=20251002062928"
+   ],
+   "sha256": "9b5e4303bfea05bb8b486ec8070184d56458782c106f0eee636a742aba238c50",
+   "size": 16769,
+   "group": "voice",
+   "sha1": "f401c5b153f2120f277daa93fac12012bd5af149"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Buffed_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/f/ff/Yuuka_Battle_Buffed_1.ogg/revision/latest?cb=20251002062916"
+   ],
+   "sha256": "a00e7b306488c51cffcb49906de2638ee7793d268525cd30342b8a8eb071992b",
+   "size": 10138,
+   "group": "voice",
+   "sha1": "682cba5db4f04110ee3bc108ddd6384aa0398a6d"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Covered_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/4f/Yuuka_Battle_Covered_1.ogg/revision/latest?cb=20251002062941"
+   ],
+   "sha256": "f23f34a24d89ce5de51a3dd543ba12a0acd00114f49c2952ae801d0483f3dabe",
+   "size": 16535,
+   "group": "voice",
+   "sha1": "227fce2b022b47b53edb62224af1b10a29ec4a67"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Damage_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/d2/Yuuka_Battle_Damage_1.ogg/revision/latest?cb=20251002062959"
+   ],
+   "sha256": "facfd5baf1df0e1d0455bf9e3382fa7dd843a8e1e508cecd66c193b4554e284b",
+   "size": 6776,
+   "group": "voice",
+   "sha1": "e6c058a5d6019e0631ac33436bf7244f95758412"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Damage_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/25/Yuuka_Battle_Damage_2.ogg/revision/latest?cb=20251002063016"
+   ],
+   "sha256": "e4fc6d7231ecc26a235b7685a2b6ddcf33cd224e6b2fbb9d2dd3b77d856c9fee",
+   "size": 8089,
+   "group": "voice",
+   "sha1": "c4421f2f82d6eed93e6b50f083d1bd02582c6d15"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Damage_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/12/Yuuka_Battle_Damage_3.ogg/revision/latest?cb=20251002063024"
+   ],
+   "sha256": "a25062a0e16da921e6a1d7cfb1c6fbf80d72679845be05f9f8aa9a34a6b640e4",
+   "size": 8138,
+   "group": "voice",
+   "sha1": "927603644d67a945640d7ae406622607cca630a0"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Defense_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/df/Yuuka_Battle_Defense_1.ogg/revision/latest?cb=20251002063032"
+   ],
+   "sha256": "1b873f59d5fb6213cbff2a3f28344b9d6957c0f39104cdee013d05ecdb3e62f5",
+   "size": 8330,
+   "group": "voice",
+   "sha1": "a32c2108f991162eb3a90d18f875aab66bb110bd"
+  },
+  {
+   "path": "voices/Yuuka_Battle_In_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/4f/Yuuka_Battle_In_1.ogg/revision/latest?cb=20251002063041"
+   ],
+   "sha256": "915d46842a6d5e34c7f6195f60c59f589898098b2317e6c6faf67426d4f98781",
+   "size": 20060,
+   "group": "voice",
+   "sha1": "4affd430376de1f3e7ffd5243d8473c9d135378a"
+  },
+  {
+   "path": "voices/Yuuka_Battle_In_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/f/fb/Yuuka_Battle_In_2.ogg/revision/latest?cb=20251002063051"
+   ],
+   "sha256": "f95c26c5dd582474cf9133e1c865cb8c24ef75952515e9658caca12382bf374e",
+   "size": 28846,
+   "group": "voice",
+   "sha1": "e6da8bb26eafa21759713045e00a6557ea8262f6"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Move_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/b7/Yuuka_Battle_Move_1.ogg/revision/latest?cb=20251002063100"
+   ],
+   "sha256": "872ece210cf0add26ed2e7f54c8b56d673b4809d98c3fcf0e0add2654c4fddb5",
+   "size": 19529,
+   "group": "voice",
+   "sha1": "fb444c64f3e22803ca81d08fd7be80e18cee4472"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Move_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/f/f7/Yuuka_Battle_Move_2.ogg/revision/latest?cb=20251002063108"
+   ],
+   "sha256": "a1d6ce06843f29bf6b9afc767734c63c4c2a0d80ea0aae3ce48c9dfa8fd90250",
+   "size": 29493,
+   "group": "voice",
+   "sha1": "d7d2ce3d5ab87e32c448cd5bfed4827aefc3f007"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Recovery_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/27/Yuuka_Battle_Recovery_1.ogg/revision/latest?cb=20251002064405"
+   ],
+   "sha256": "c5e963c67e6c608b8ef2c515eadf97ddea8f8025ab27723078fdb31ffb8e29b3",
+   "size": 17958,
+   "group": "voice",
+   "sha1": "cd19917ab6e58d31f55236448303319313feeead"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Retire.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/4a/Yuuka_Battle_Retire.ogg/revision/latest?cb=20251002063141"
+   ],
+   "sha256": "6709f60fd72a197980885b352f747793fdd72d1f9e493daabac2d5d8dd9de21f",
+   "size": 20551,
+   "group": "voice",
+   "sha1": "40b4237d194693a4dd29912e83d3347476983e91"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Shout_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/5/53/Yuuka_Battle_Shout_1.ogg/revision/latest?cb=20251002055319"
+   ],
+   "sha256": "606994b236730f5bf41b331a59ba61c750ff033fdd938d7011e6fb371f77dae0",
+   "size": 6873,
+   "group": "voice",
+   "sha1": "de593fb331b0d9df3d505d189d22dc6e20b63197"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Shout_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/d7/Yuuka_Battle_Shout_2.ogg/revision/latest?cb=20251002055327"
+   ],
+   "sha256": "f0b97b83c82b103cbab8ec727d3417582530befbd3eb1ce9382738f1a0322be8",
+   "size": 5885,
+   "group": "voice",
+   "sha1": "7a329088b9c345c5d9a3eee6fd2657497ff4881c"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Shout_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/5/55/Yuuka_Battle_Shout_3.ogg/revision/latest?cb=20251002055336"
+   ],
+   "sha256": "afb6688e961e34c9d89116935dd9754c87f32d76750f1d7940a3c8c5de66e25e",
+   "size": 6307,
+   "group": "voice",
+   "sha1": "0ae2e0ea32fbfec686201025b4ff06be740b894f"
+  },
+  {
+   "path": "voices/Yuuka_Battle_TacticalAction_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/3e/Yuuka_Battle_TacticalAction_1.ogg/revision/latest?cb=20251002063149"
+   ],
+   "sha256": "949b28eaceccc10125168c7bfe8918de9d0985104a83c3a7ebbba40b4467063f",
+   "size": 8971,
+   "group": "voice",
+   "sha1": "1725200924d42e365cac321b98f6d8c5909ece4c"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Victory_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/a/ae/Yuuka_Battle_Victory_1.ogg/revision/latest?cb=20251002063157"
+   ],
+   "sha256": "a5aacd826290e3a5b7bf858059a4260f21740437d7c1cc0afa2be09d9f0a581b",
+   "size": 19473,
+   "group": "voice",
+   "sha1": "19588fcc427faf23dd6c66c6272e52cdb009227c"
+  },
+  {
+   "path": "voices/Yuuka_Battle_Victory_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/a/a5/Yuuka_Battle_Victory_2.ogg/revision/latest?cb=20251002063206"
+   ],
+   "sha256": "d7f38653f11e8d22789a4b25bdfca23401402e5b3da4a43e2ec3b23f2eea8984",
+   "size": 28328,
+   "group": "voice",
+   "sha1": "d4c2922e9ffb822fcb410cd0b39946c79589bf65"
+  },
+  {
+   "path": "voices/Yuuka_Cafe_Act_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/6/6a/Yuuka_Cafe_Act_1.ogg/revision/latest?cb=20251002055344"
+   ],
+   "sha256": "888a4d9e8fdc1f2f424b27c78a360fc1ceeb2ce5c2690774a158a963de25e4fe",
+   "size": 54333,
+   "group": "voice",
+   "sha1": "1d1fa6e6ae0d4da2d4b50fb01bf6041238a23a6c"
+  },
+  {
+   "path": "voices/Yuuka_Cafe_Act_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/7/79/Yuuka_Cafe_Act_2.ogg/revision/latest?cb=20251002055353"
+   ],
+   "sha256": "9e2d23d7da30b21a7db241e3a24a545c1512007ceed2af1aa08f4f591880a273",
+   "size": 39051,
+   "group": "voice",
+   "sha1": "6b7448592bdcdd072c12f2d843b6d50d7e767dde"
+  },
+  {
+   "path": "voices/Yuuka_Cafe_monolog_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/c/c9/Yuuka_Cafe_monolog_1.ogg/revision/latest?cb=20251002055402"
+   ],
+   "sha256": "439fd8899349e8f712f1bc1dd94988e2e211bffcd5c8475b53906eca153d6755",
+   "size": 19841,
+   "group": "voice",
+   "sha1": "789b7d9a8fb8cc8dbf7f5c741769f45d1369564e"
+  },
+  {
+   "path": "voices/Yuuka_Cafe_monolog_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/b2/Yuuka_Cafe_monolog_2.ogg/revision/latest?cb=20251002055412"
+   ],
+   "sha256": "59e16ef8408b8cdaa35f63cea852ae9cb43bbd1a9020a416ddfc2c34eaae8441",
+   "size": 32949,
+   "group": "voice",
+   "sha1": "fad6c7b1012405d53546c9a56849185d9fc14a15"
+  },
+  {
+   "path": "voices/Yuuka_CommonSkill.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/a/ae/Yuuka_CommonSkill.ogg/revision/latest?cb=20251002063214"
+   ],
+   "sha256": "9da1356f2b49dd2196567a9bc6a3c53630ab141474af4d47938d79eee084275f",
+   "size": 14291,
+   "group": "voice",
+   "sha1": "15a5a6bbd789faa6c2225cbdc6358e01b96e5adb"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/6/6b/Yuuka_ExSkill_1.ogg/revision/latest?cb=20251002063225"
+   ],
+   "sha256": "5757fcc333ff13e68bdb9a8452d4e60cf92abae418d58b49cf6d64be13b7e1b8",
+   "size": 26188,
+   "group": "voice",
+   "sha1": "b9262c4788a8440b28e790f666215bb1fada18b0"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/2f/Yuuka_ExSkill_2.ogg/revision/latest?cb=20251002063234"
+   ],
+   "sha256": "d4e8d08b0dde953a0312ffc21185bee8c70938dc69750835943073bb85fbf9dd",
+   "size": 30616,
+   "group": "voice",
+   "sha1": "1e47f432147b6ac4cca8d39c350eb7c5793e3d4e"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/1b/Yuuka_ExSkill_3.ogg/revision/latest?cb=20251002063308"
+   ],
+   "sha256": "61480fc91f854601ee01f402f8fa8b79a3794f79d05cc1eb0c16173f9c29ce6b",
+   "size": 32308,
+   "group": "voice",
+   "sha1": "25b0d20f2b8912845b5ebc2ab1082a4f80770883"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_Level_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/e/e4/Yuuka_ExSkill_Level_1.ogg/revision/latest?cb=20251002063318"
+   ],
+   "sha256": "0054e4bc47d90d5327bd8ef68071117c4b4ce7dc34328f9999b3fcf6f7dcc8c8",
+   "size": 17285,
+   "group": "voice",
+   "sha1": "e3f0becf656ebcde3739c4ec4373adc8d943ebe9"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_Level_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/de/Yuuka_ExSkill_Level_2.ogg/revision/latest?cb=20251002063328"
+   ],
+   "sha256": "681a6614f9a8b12fd4e6e5037c1293212b42ce2b0d36773966a5f732e0ccbe18",
+   "size": 14155,
+   "group": "voice",
+   "sha1": "9420ba1fb7b0adfbc3e0975aea29b07cea22c744"
+  },
+  {
+   "path": "voices/Yuuka_ExSkill_Level_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/1f/Yuuka_ExSkill_Level_3.ogg/revision/latest?cb=20251002063336"
+   ],
+   "sha256": "c79e633405a19325c8917d8895537b36b8db3ca5e175941df9e8875461584c38",
+   "size": 15949,
+   "group": "voice",
+   "sha1": "827dd00f1f213b29bfead660e91e783b95c984cc"
+  },
+  {
+   "path": "voices/Yuuka_ExWeapon_Get.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/0/08/Yuuka_ExWeapon_Get.ogg/revision/latest?cb=20251002055502"
+   ],
+   "sha256": "b796043637d8d8db76b364bf31ec98b3233d2ffb7dfd15fbc3f534effb8a6826",
+   "size": 27600,
+   "group": "voice",
+   "sha1": "466a10483d66e6fbe2d0ca24e9b4d0fc771374f7"
+  },
+  {
+   "path": "voices/Yuuka_Formation_In_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/20/Yuuka_Formation_In_1.ogg/revision/latest?cb=20251002055514"
+   ],
+   "sha256": "27f45c4548f7b68bc6a344248d5935b582ab9efc673bdec9e4c1e718388cd398",
+   "size": 14184,
+   "group": "voice",
+   "sha1": "274fb65ed829436fadc0c8e5dbed60fab4685636"
+  },
+  {
+   "path": "voices/Yuuka_Formation_In_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/b9/Yuuka_Formation_In_2.ogg/revision/latest?cb=20251002055523"
+   ],
+   "sha256": "329a0b120322995e20e549d88bac347a85e4c7842e483c5ba270179df39551cc",
+   "size": 19698,
+   "group": "voice",
+   "sha1": "c27aa8a6cf820ef44a70844fc4987d06e012f4ff"
+  },
+  {
+   "path": "voices/Yuuka_Formation_Select.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/15/Yuuka_Formation_Select.ogg/revision/latest?cb=20251002055532"
+   ],
+   "sha256": "929ceef4fffd08555059063882ee84af756c9cb1cef3287db94eb564ec42305d",
+   "size": 28204,
+   "group": "voice",
+   "sha1": "708bf95c0a056a43f0f8de68bc3e04211ddb6f17"
+  },
+  {
+   "path": "voices/Yuuka_Gachaget.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/0/01/Yuuka_Gachaget.ogg/revision/latest?cb=20251002055542"
+   ],
+   "sha256": "bdac5424dc13071aa010352497a6937258a6fb5b5f1fd79f93575c1e7432b182",
+   "size": 53426,
+   "group": "voice",
+   "sha1": "97c5871c36fbc06218be083e9ee8d58ad619ec48"
+  },
+  {
+   "path": "voices/Yuuka_Growup_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/6/6b/Yuuka_Growup_1.ogg/revision/latest?cb=20251002055824"
+   ],
+   "sha256": "af7046fad4d3cb1f57e4fbb0bc37df946bd8cb57529c115a9a541518eb275e5c",
+   "size": 21361,
+   "group": "voice",
+   "sha1": "fdfd39cf6d62860b59c6d7bedaf83c615e175828"
+  },
+  {
+   "path": "voices/Yuuka_Growup_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/49/Yuuka_Growup_2.ogg/revision/latest?cb=20251002055833"
+   ],
+   "sha256": "e9ebe36a1b640ffca7cec00e0c7d57946923a6e49537f3d46c2d5b18b7656b9f",
+   "size": 31932,
+   "group": "voice",
+   "sha1": "dd764785e31f311ea39c07a72750c95663442b91"
+  },
+  {
+   "path": "voices/Yuuka_Growup_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/3c/Yuuka_Growup_3.ogg/revision/latest?cb=20251002055844"
+   ],
+   "sha256": "2dfbd30fc1c16777bd8f12934493d9d328d3d794f6a6e8180d0dea85077a7fcf",
+   "size": 24478,
+   "group": "voice",
+   "sha1": "49a511e403551af7b928842a1b6a1608fc90db10"
+  },
+  {
+   "path": "voices/Yuuka_Growup_4.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/be/Yuuka_Growup_4.ogg/revision/latest?cb=20251002055855"
+   ],
+   "sha256": "60cf2e1e152211edb82626cb74e097caf278bc948d8001abf0218dc13e8bf168",
+   "size": 50175,
+   "group": "voice",
+   "sha1": "b4696792b4344731937ac3142e4cbf7733cf62b8"
+  },
+  {
+   "path": "voices/Yuuka_Lobby_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/47/Yuuka_Lobby_1.ogg/revision/latest?cb=20251002055904"
+   ],
+   "sha256": "fba47c7373e3e858d4ffcdc27b367e262603c0487784be7df9c708313b613e18",
+   "size": 37772,
+   "group": "voice",
+   "sha1": "f0289ba302ce1eca7d5cf5194e576744577e7466"
+  },
+  {
+   "path": "voices/Yuuka_Lobby_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/6/62/Yuuka_Lobby_2.ogg/revision/latest?cb=20251002055917"
+   ],
+   "sha256": "7bc67194d4587ddd5fb57d4f4a1485edf0a1e83f56433f1da753e320a6e4dbc0",
+   "size": 46643,
+   "group": "voice",
+   "sha1": "021a8161901b4e0177d63994b64b6c8e17733557"
+  },
+  {
+   "path": "voices/Yuuka_Lobby_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/be/Yuuka_Lobby_3.ogg/revision/latest?cb=20251002055930"
+   ],
+   "sha256": "ecaeaa2370f24387bad8df5f103dd95cc00258317ad6adfbb29499ee9471f64a",
+   "size": 32339,
+   "group": "voice",
+   "sha1": "a80d21162c359d40d096510872ffa0f803e7b7a0"
+  },
+  {
+   "path": "voices/Yuuka_Lobby_4.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/0/05/Yuuka_Lobby_4.ogg/revision/latest?cb=20251002060107"
+   ],
+   "sha256": "af63d74f5b9cf0e0348980597129dee865fba2abde51d02d21933be85b1686f3",
+   "size": 76095,
+   "group": "voice",
+   "sha1": "e89f8ac5e3c4370a7edda8817083378a4f01fdbf"
+  },
+  {
+   "path": "voices/Yuuka_Lobby_5.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/3f/Yuuka_Lobby_5.ogg/revision/latest?cb=20251002060115"
+   ],
+   "sha256": "e172bb9c438ee328eb50349066da153ba5d5c19fd7fca6add8311bc5e74cc67b",
+   "size": 46914,
+   "group": "voice",
+   "sha1": "cc14ff9237c700ec6cbb0da827e7d38374aefb60"
+  },
+  {
+   "path": "voices/Yuuka_LogIn_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/8/87/Yuuka_LogIn_1.ogg/revision/latest?cb=20251002060126"
+   ],
+   "sha256": "10082aee78600d0d4443bfdd14b989d41ec0406a2e43763c9714ff8c66ae4ed8",
+   "size": 30099,
+   "group": "voice",
+   "sha1": "d46149029ce5086b8f7bf2aee0d5507e41155039"
+  },
+  {
+   "path": "voices/Yuuka_LogIn_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/d1/Yuuka_LogIn_2.ogg/revision/latest?cb=20251002060135"
+   ],
+   "sha256": "77c37b98e3eb433573f892bf6792ce057ff60ef315dc2f01480e9eb12b7a2d43",
+   "size": 47632,
+   "group": "voice",
+   "sha1": "5f5d5d4237b03b235be2157ef4cfd7f248bc6ce2"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_1_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/19/Yuuka_MemorialLobby_1_1.ogg/revision/latest?cb=20251002060147"
+   ],
+   "sha256": "c8fd8f9b7fb548999ddea487eb601c55350c4ca0307a256f1f7132be9cfb6ba2",
+   "size": 48400,
+   "group": "voice",
+   "sha1": "e4f88af9063f58e6dfa608ffb89d86fc99fc1405"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_1_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/dd/Yuuka_MemorialLobby_1_2.ogg/revision/latest?cb=20251002060159"
+   ],
+   "sha256": "9045100ca9e1b4f221267e1e4d132e2d8629993f3bbee4a598ab3823932ce88d",
+   "size": 36455,
+   "group": "voice",
+   "sha1": "dafe99861907254f6d02b850aa186c848eee487e"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_2_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/17/Yuuka_MemorialLobby_2_1.ogg/revision/latest?cb=20251002060208"
+   ],
+   "sha256": "5c223a6c2265e0dad7b6f27a151cf254081e9533658db5d9f12fc7fdab8417ef",
+   "size": 59072,
+   "group": "voice",
+   "sha1": "522b70be169d111175c96d7ff2d85e3ae1aab5fd"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_2_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/22/Yuuka_MemorialLobby_2_2.ogg/revision/latest?cb=20251002060218"
+   ],
+   "sha256": "7a1e59c351a56792372f548a8627feb29e0780340d3883be8adec6f24269d26f",
+   "size": 30238,
+   "group": "voice",
+   "sha1": "0d0f9d97dae4cee229b074a2fccc99d910f951f5"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_3_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/7/79/Yuuka_MemorialLobby_3_1.ogg/revision/latest?cb=20251002060227"
+   ],
+   "sha256": "00cdaef5aea9c25714024728445f91e1d6d9a8e5bdf301d90ba2844e21abfa0a",
+   "size": 74679,
+   "group": "voice",
+   "sha1": "d77871fba955b2f2316e79f8767c88227021e9b6"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_3_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/7/7a/Yuuka_MemorialLobby_3_2.ogg/revision/latest?cb=20251002060237"
+   ],
+   "sha256": "b14cf7294666e012314e1965a6fb2fe914d82ec46764ad4c909a52ee7442501b",
+   "size": 43531,
+   "group": "voice",
+   "sha1": "f7bea6760007f8e0d605f3a0287e394cbe32deec"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_4_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/0/03/Yuuka_MemorialLobby_4_1.ogg/revision/latest?cb=20251002060246"
+   ],
+   "sha256": "2fbf402eb1f10d1384a65633bb09024c61eddec98a87ddaf3dd105592e1eb318",
+   "size": 34794,
+   "group": "voice",
+   "sha1": "f26387d509e739d3ee332ffe6dbdc8a6808be879"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_4_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/4d/Yuuka_MemorialLobby_4_2.ogg/revision/latest?cb=20251002060255"
+   ],
+   "sha256": "59b0eaf82f9a7497b0e7b0ad6c5f2fae5380deaf15afca1aedcd620fa17b0104",
+   "size": 62915,
+   "group": "voice",
+   "sha1": "a4d4a85c22b0cc9b0cb27feb472796b41e886bcb"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_4_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/0/09/Yuuka_MemorialLobby_4_3.ogg/revision/latest?cb=20251002060303"
+   ],
+   "sha256": "eece8841bfefa4476ecf3cc91a411edcf0a18efa6953bda16e6dd9e1491a35e2",
+   "size": 24085,
+   "group": "voice",
+   "sha1": "e0c7888ca746db4b5f5f80e639e4ee2d441b68a2"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_5_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/3b/Yuuka_MemorialLobby_5_1.ogg/revision/latest?cb=20251002060313"
+   ],
+   "sha256": "aa3de16cf835a34d511766c6f5ae44a0451398e7f6c9fa7616f5fdecded5a128",
+   "size": 43618,
+   "group": "voice",
+   "sha1": "17f69b53e96ccb618d065543061f3f2deb6c8cdf"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_5_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/8/8f/Yuuka_MemorialLobby_5_2.ogg/revision/latest?cb=20251002060322"
+   ],
+   "sha256": "3c5b0ffeec538ba1491311add0b8d930d15a4753e47b8543a5032326293387ea",
+   "size": 29399,
+   "group": "voice",
+   "sha1": "8844f69c0f81ef187ded014857960520131382b3"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_6_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/30/Yuuka_MemorialLobby_6_1.ogg/revision/latest?cb=20251002060511"
+   ],
+   "sha256": "9fcce29ec50d18074d1cda0fa78330deb9848dd529296118b4cc74a80f36e7c9",
+   "size": 38971,
+   "group": "voice",
+   "sha1": "bf6b218cfe3524d6e5ed5d8e6b0dc02ced57a116"
+  },
+  {
+   "path": "voices/Yuuka_MemorialLobby_6_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/7/7b/Yuuka_MemorialLobby_6_2.ogg/revision/latest?cb=20251002060520"
+   ],
+   "sha256": "46c77db3f534358fe222fc0bf3b887ab4021b59ca6e18111fc175bccb066587e",
+   "size": 36863,
+   "group": "voice",
+   "sha1": "bc2cb6c52392476a16b96b8d08b1797aba7b2b42"
+  },
+  {
+   "path": "voices/Yuuka_Relationship_Up_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/1c/Yuuka_Relationship_Up_1.ogg/revision/latest?cb=20251002060540"
+   ],
+   "sha256": "3fe060fb16c30cf85da1c7d5f2ee39629274109db155a990bf5295df6f9c41e2",
+   "size": 54071,
+   "group": "voice",
+   "sha1": "2cd3ed196e6b93e1a1c57ab2677abe8d92e0c8ac"
+  },
+  {
+   "path": "voices/Yuuka_Relationship_Up_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/d/d2/Yuuka_Relationship_Up_2.ogg/revision/latest?cb=20251002060549"
+   ],
+   "sha256": "1a0aec2259921e6b9315c32b04cda62e44b642c5d536d576205fc85a1c7ef81a",
+   "size": 37267,
+   "group": "voice",
+   "sha1": "fd9de1e97b899a0fc7fa8f4c837661577892279d"
+  },
+  {
+   "path": "voices/Yuuka_Relationship_Up_3.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/31/Yuuka_Relationship_Up_3.ogg/revision/latest?cb=20251002060600"
+   ],
+   "sha256": "6b9a17f03c9b3418f1166322d5542101c02acb4a3cce48894867ece0ebee9a38",
+   "size": 53757,
+   "group": "voice",
+   "sha1": "680a00eb284d3c1d3b99d7ed75d42379020f6660"
+  },
+  {
+   "path": "voices/Yuuka_Relationship_Up_4.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/8/87/Yuuka_Relationship_Up_4.ogg/revision/latest?cb=20251002062603"
+   ],
+   "sha256": "30058786db5d9512d99a2a9463617c3009a4fe91fed1e18fd1edfdaa8b364b48",
+   "size": 40573,
+   "group": "voice",
+   "sha1": "5a719fe492ec87ebccc94ef5873d9948fc6f183b"
+  },
+  {
+   "path": "voices/Yuuka_Season_Birthday.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/27/Yuuka_Season_Birthday.ogg/revision/latest?cb=20251002062616"
+   ],
+   "sha256": "5b11240658ad4c649a0df3f7247794a37987b380884948f5a85a029509e4a5a7",
+   "size": 73430,
+   "group": "voice",
+   "sha1": "a234040f59497b836f7f8bd80d33fb2a4758d8a8"
+  },
+  {
+   "path": "voices/Yuuka_Season_Birthday_Player.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/f/fa/Yuuka_Season_Birthday_Player.ogg/revision/latest?cb=20251002062624"
+   ],
+   "sha256": "19080f31183d44838719f3248e9be23e4d69c9408c68073b0d5a932a6d68f01a",
+   "size": 61780,
+   "group": "voice",
+   "sha1": "654d89e1021928b1d911b3909d03bd051ac2d100"
+  },
+  {
+   "path": "voices/Yuuka_Season_Halloween.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/c/ce/Yuuka_Season_Halloween.ogg/revision/latest?cb=20251002062633"
+   ],
+   "sha256": "2c53a807e7c504a5ea92ca58b611f80c23cb1c919884c082ca2ab457a8ba6871",
+   "size": 51340,
+   "group": "voice",
+   "sha1": "3c6c2ac27a48492998bca09ade1fb761ff7796c3"
+  },
+  {
+   "path": "voices/Yuuka_Season_NewYear.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/6/60/Yuuka_Season_NewYear.ogg/revision/latest?cb=20251002062705"
+   ],
+   "sha256": "1dc6af74cc0f072bb8ea01133e8b030ce21dec88b812505d9764df4486836035",
+   "size": 44283,
+   "group": "voice",
+   "sha1": "7c5d0e27f7e0ae50d65f7a2cea4cbf5ced272d7f"
+  },
+  {
+   "path": "voices/Yuuka_Season_Xmas.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/b/b0/Yuuka_Season_Xmas.ogg/revision/latest?cb=20251002062806"
+   ],
+   "sha256": "a4afa9118592c64b489d7701d263c1c29e0491cddd490727fcb743c526e23a12",
+   "size": 70799,
+   "group": "voice",
+   "sha1": "7ce2dab8af467875c558cd2cf2240b48a5899d85"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_Defeat_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/c/c6/Yuuka_Tactic_Defeat_1.ogg/revision/latest?cb=20251002062820"
+   ],
+   "sha256": "f77c89b588cbc2849bd4a147d835df7531709105619445b46de7826651036877",
+   "size": 32325,
+   "group": "voice",
+   "sha1": "c26bc10b12108d0a99c2ffcb677028635d1551d8"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_Defeat_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/9/92/Yuuka_Tactic_Defeat_2.ogg/revision/latest?cb=20251002062832"
+   ],
+   "sha256": "26b54f9613a64432601044b6489d744bcd46d462a4a134a14834f14f50056464",
+   "size": 22592,
+   "group": "voice",
+   "sha1": "b513a715e464fa4f6c00885e1e61d4d1fbf68886"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_In_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/2/2b/Yuuka_Tactic_In_1.ogg/revision/latest?cb=20251002062842"
+   ],
+   "sha256": "20045fd175c322d4cd77e47493b7c8ce9fb36fb6aa5a5ef059d8b2c28c0cb37a",
+   "size": 27862,
+   "group": "voice",
+   "sha1": "58e3b61ada7951c5f11069c4c51c31cd0e155f11"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_In_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/3/3d/Yuuka_Tactic_In_2.ogg/revision/latest?cb=20251002062850"
+   ],
+   "sha256": "96240942f86ab9d1422201310ad621d15341386437114d25ea3d20d75b026dc6",
+   "size": 35709,
+   "group": "voice",
+   "sha1": "e91505ae962bf1a5401a3cb1f660615824ce0091"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_Victory_1.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/9/96/Yuuka_Tactic_Victory_1.ogg/revision/latest?cb=20251002062900"
+   ],
+   "sha256": "0d63523e3abac93fa758f38342c0069080f9475e292225b060e77b6d474f2c46",
+   "size": 16207,
+   "group": "voice",
+   "sha1": "63c8a9bd9b7d26ec3d7079badcd807f6a22320fd"
+  },
+  {
+   "path": "voices/Yuuka_Tactic_Victory_2.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/4/4b/Yuuka_Tactic_Victory_2.ogg/revision/latest?cb=20251002062908"
+   ],
+   "sha256": "ce85d722a779f1764dddac97b1591347a2befac4952cc3122f6de79582e1641a",
+   "size": 27632,
+   "group": "voice",
+   "sha1": "73e38934a68ac254d0268bef035cec8ea0859313"
+  },
+  {
+   "path": "voices/Yuuka_Title.ogg",
+   "urls": [
+    "https://static.wikia.nocookie.net/blue-archive/images/1/1d/Yuuka_Title.ogg/revision/latest?cb=20251002063350"
+   ],
+   "sha256": "6e5ac439ac6fbee76350215bfdf7ec91e9cb7f7a6a36aa6c8c7c17a9fd1a38ec",
+   "size": 10628,
+   "group": "voice",
+   "sha1": "00bc263edcbfef8c66b4395147b2fb3ad271f907"
+  }
+ ]
+}
