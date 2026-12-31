@@ -2,6 +2,7 @@
  "id": "camellia",
  "name": "Camellia (椿)",
  "variant": "Live2D",
+ "category": "Wuthering Waves",
  "kind": "2d",
  "rig_format": "cubism-moc3-v5",
  "version": "1.0",

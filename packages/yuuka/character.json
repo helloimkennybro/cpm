@@ -43,6 +43,30 @@
     "face_gap": 18,
     "width": 440
   },
+  "theme": {
+    "accent": "#3E8BE8",
+    "_about": "Her colours in the app: the accent follows her unless the user picks their own (Settings > Appearance)."
+  },
+  "docks": [
+    {
+      "type": "messenger",
+      "title": "MomoTalk",
+      "icon": "chat",
+      "hint": "Sensei messaged you on MomoTalk, the messenger app everyone in Kivotos uses.",
+      "placeholder": "Message Yuuka",
+      "empty": "Text Yuuka on MomoTalk. She answers like a text, without speaking.",
+      "style": {
+        "header": "#F78FA7",
+        "header_text": "#FFFFFF",
+        "background": "#EEF2F6",
+        "her_bubble": "#4C5B6F",
+        "her_text": "#FFFFFF",
+        "my_bubble": "#4A8AD8",
+        "my_text": "#FFFFFF"
+      },
+      "_about": "MomoTalk is Blue Archive's messenger; this is the engine's messenger dock in its colours (no game art)."
+    }
+  ],
   "variant": "Normal",
   "thumbnail": "thumb.png",
   "assets": "assets.json",

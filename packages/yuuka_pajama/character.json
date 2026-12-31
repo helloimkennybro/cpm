@@ -21,6 +21,10 @@
   "face_gap": 18,
   "width": 440
  },
+ "theme": {
+  "accent": "#7B74D6",
+  "_about": "A softer violet for her pajama outfit; MomoTalk comes from Yuuka (extends)."
+ },
  "lines": "lines.json",
  "thumbnail": "thumb.png",
  "assets": "assets.json",

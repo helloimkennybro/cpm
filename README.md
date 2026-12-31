@@ -27,6 +27,44 @@ Sometimes a package is only JSON and everything is downloaded. Sometimes the mes
 It depends on legal availability and on the licence the creator gave, which is recorded in `license` and credited in the app.
 Nothing is ever hosted here without that permission.
 
+## Category, colours and docks (Angel Engine 1.2)
+
+**Category.** `package.json` (and a catalog entry) names the character's category: the game or series she is from, or `"Original"`.
+The Library shows one pill per category above the cards, and search matches it too. A package without one is sorted by its tags
+(`blue archive`, `wuthering-waves`, `original`), else under "Other".
+
+```json
+"category": "Blue Archive"
+```
+
+**Colours.** `character.json` `"theme": {"accent": "#3E8BE8"}` is her colour. The interface takes it while she is on screen (the
+first swatch in Settings > Appearance, on by default); a colour the user picks themselves turns that off. An outfit may have its own
+(Pajama Yuuka is violet).
+
+**Docks.** Small apps that belong to her, each a round button under the gear that opens a panel on the right. The engine ships the
+dock *types*; a character only fills them in with JSON, so a package never brings code:
+
+```json
+"docks": [
+  {"type": "messenger", "title": "MomoTalk", "icon": "chat",
+   "hint": "Sensei messaged you on MomoTalk, the messenger app everyone in Kivotos uses.",
+   "placeholder": "Message Yuuka", "empty": "Text her. She answers like a text, without speaking.",
+   "style": {"header": "#F78FA7", "header_text": "#FFFFFF", "background": "#EEF2F6",
+             "her_bubble": "#4C5B6F", "her_text": "#FFFFFF", "my_bubble": "#4A8AD8", "my_text": "#FFFFFF"}},
+  {"type": "ledger", "id": "seminar_ledger", "title": "Seminar Ledger", "icon": "ledger", "currency": "¥", "budget": 30000,
+   "hello": "[warm 0.3] 今月の支出、ちゃんと記録してくださいね。",
+   "lines": {"fine": ["[warm 0.4] ..."], "careful": ["[concerned 0.4] ..."], "near": ["[stern 0.45] ..."], "over": ["[stern 0.5] ..."]}}
+]
+```
+
+| type | what it is |
+|---|---|
+| `messenger` | a phone messenger with her: the same conversation as the chat, but a message typed here is a text. Her brain is told so (`hint` is added to the engine's own texting note), she answers in short bubbles, one per line, and does not say it out loud. |
+| `ledger` | an expense book: amounts and what they were for, this month's total against `budget`. After each entry she says one of `lines` (by how much of the budget is gone: under half `fine`, from half `careful`, from 85% `near`, over `over`) in her own voice. Kept in `data/docks/<id>.json`, so her outfits share one book. |
+
+`icon` is one of `chat`, `note`, `ledger`, `star`. Up to 4 docks. Her lines use her own emotion tags, like `lines.json`.
+An outfit (`"extends"`) has her docks unless it lists its own.
+
 ## How a character gets installed
 
 1. The user points Angel Engine at this catalog (Settings > Library).

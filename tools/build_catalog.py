@@ -10,7 +10,7 @@ import hashlib, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-META_KEYS = ('id', 'name', 'variant', 'kind', 'version', 'summary', 'author', 'license', 'tags', 'rig_format', 'redistribution',
+META_KEYS = ('id', 'name', 'variant', 'category', 'kind', 'version', 'summary', 'author', 'license', 'tags', 'rig_format', 'redistribution',
              'requires', 'source', 'source_page', 'credit', 'linked_groups')
 
 

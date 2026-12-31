@@ -96,6 +96,11 @@ def validate(root=ROOT, catalog=None):
             errs.append('%s: rig_format %r is not one the engine reads (%s)' % (cid, meta.get('rig_format'), ', '.join(sorted(RIGS))))
         if meta.get('linked_groups') is not None and not (isinstance(meta['linked_groups'], list) and all(isinstance(g, str) for g in meta['linked_groups'])):
             errs.append('%s: linked_groups must be a list of group names' % cid)
+        cat = meta.get('category')
+        if cat is None:
+            warns.append('%s: no "category" (the Library sorts characters by it: the game or series she is from, or "Original")' % cid)
+        elif not isinstance(cat, str) or not cat.strip() or len(cat) > 32:
+            errs.append('%s: "category" must be a short name (1-32 characters)' % cid)
         if meta.get('redistribution') not in REDIST:
             errs.append('%s: redistribution must be none, links or full' % cid)
         if meta.get('source_page') and not https(meta['source_page']):
