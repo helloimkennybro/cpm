@@ -403,7 +403,6 @@
     "_about": "voices/: her Japanese voice lines from the Wuthering Waves wiki (downloaded by the asset downloader, never hosted here), voice.json (emotion -> reference clips and delivery; picked from what each line IS, not confirmed by listening: tune in Studio > Voice), clip_metadata/ (official transcripts + durations). No breath.json yet (the vocoder breath is left as the codec makes it) and ref_latents.safetensors is built locally after the clips are downloaded (python3 engine/voice/tts/runtime/ref_latents.py with CHARACTER=camellia); without it each emotion's references are encoded at first use, which adds about a second to the first sentence.",
     "recordings": "voices",
     "config": "voices/voice.json",
-    "breath": "voices/breath.json",
     "latents": "voices/ref_latents.safetensors",
     "manifest": "voices/clip_metadata/manifest.json"
   }
