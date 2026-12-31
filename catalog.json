@@ -26,49 +26,49 @@
     "files": [
      {
       "path": "LICENCE-NOTICE.txt",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/LICENCE-NOTICE.txt",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/LICENCE-NOTICE.txt",
       "sha256": "992b463ed16080e0191a3a71126882c3079bfe4ac67c782f33b957404c00468c",
       "size": 817
      },
      {
       "path": "assets.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/assets.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/assets.json",
       "sha256": "354026fd9ed37ea49545f3d998dd489aa7fc6f54a68a8f22073755000eef1c0c",
       "size": 29389
      },
      {
       "path": "character.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/character.json",
-      "sha256": "86643cad26ead761dad3d0b5d37a6f8ec41b581e51be477443efd74074e8afc7",
-      "size": 15249
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/character.json",
+      "sha256": "fd4760514b5d1b70bd8db98af0e055b9a28ddb7d9d0cd05a59d8756bd3fef9c1",
+      "size": 15213
      },
      {
       "path": "lines.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/lines.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/lines.json",
       "sha256": "4750e06eb609a6c707ee1ce69c9810bb6a3a933df10d635fd4328abff1c56912",
       "size": 7302
      },
      {
       "path": "lines_en.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/lines_en.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/lines_en.json",
       "sha256": "3ab18e82614129766e62c2881e89ef438161e6755eada66bbd0be2a5f6a2ccd2",
       "size": 10071
      },
      {
       "path": "voices/clip_metadata/manifest.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/voices/clip_metadata/manifest.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/voices/clip_metadata/manifest.json",
       "sha256": "dad5e4f8c8a5fffc1c88966d493e7cf7348af1871de1435f8ef4400cfbb4b9f1",
       "size": 18190
      },
      {
       "path": "voices/voice.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/camellia/voices/voice.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/camellia/voices/voice.json",
       "sha256": "566fe94161b7bff2612374bad6a1e92e31b00efbae6eef7890c49cc663b420c0",
       "size": 4866
      }
     ]
    },
-   "size": 85884
+   "size": 85848
   },
   {
    "id": "yuuka",
@@ -92,43 +92,43 @@
     "files": [
      {
       "path": "assets.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/assets.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/assets.json",
       "sha256": "600701e7d1e0a45a9efa7c10cf3795c0d6eaa389c3f6b1519b1650557511d847",
       "size": 30586
      },
      {
       "path": "character.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/character.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/character.json",
       "sha256": "d8c55682ff12ad14e1856390baba6891e13873ba8d81b6435017b8217d8f844c",
       "size": 41362
      },
      {
       "path": "lines.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/lines.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/lines.json",
       "sha256": "4f6594ba81b2935ba056c5cd7ff4a9d855d4a549c74ad67261c30e4abd95d24d",
       "size": 33413
      },
      {
       "path": "lines_en.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/lines_en.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/lines_en.json",
       "sha256": "8698d20d5639f93548bb8164f3384e9396c1b14cabbc2e91e7a8db44b00d1488",
       "size": 1517
      },
      {
       "path": "voices/breath.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/voices/breath.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/voices/breath.json",
       "sha256": "4f69a4bf65a07e0f7693d7a8177d91e29056f656e6f5ce3eb6fb441ba07c43c6",
       "size": 542
      },
      {
       "path": "voices/clip_metadata/manifest.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/voices/clip_metadata/manifest.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/voices/clip_metadata/manifest.json",
       "sha256": "c5ae59a9a3a3397b0abcff6f549feadd5f76d923c476ad4e670f5f8b2ec8c71c",
       "size": 23104
      },
      {
       "path": "voices/voice.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka/voices/voice.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka/voices/voice.json",
       "sha256": "b23ce133ca0460c80c94c086ece6509138b7d5a04c3e6b4d86b24be94a161981",
       "size": 5025
      }
@@ -160,25 +160,25 @@
     "files": [
      {
       "path": "assets.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka_pajama/assets.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka_pajama/assets.json",
       "sha256": "04505e4c856eed506a4dec20df14751503e89c81580c2a8b609ae6f199fdd11d",
       "size": 2417
      },
      {
       "path": "character.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka_pajama/character.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka_pajama/character.json",
       "sha256": "1a4365796441374aba809b394bd1330ff92e729135d7eb398582fe6a7bdc9d29",
       "size": 25845
      },
      {
       "path": "lines.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka_pajama/lines.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka_pajama/lines.json",
       "sha256": "4d7985484a31e63782c1ed207be2b8e7160db2cd4ee670d54b9000f4e255b0df",
       "size": 34854
      },
      {
       "path": "lines_en.json",
-      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/main/packages/yuuka_pajama/lines_en.json",
+      "url": "https://raw.githubusercontent.com/helloimkennybro/cpm/75a72dd5f3255ea3ecb0bc5514926d7f4f28f583/packages/yuuka_pajama/lines_en.json",
       "sha256": "e6231a48c4a6574b391beee7804ac5af613310e5728776c887892b6d938eae86",
       "size": 754
      }
