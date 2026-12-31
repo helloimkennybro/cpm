@@ -1,5 +1,7 @@
 # CPM: Character Package Manager catalog for Angel Engine
 
+Angel Engine is made for Blue Archive fans first; packages for characters from other games and creators are welcome too.
+
 This repository holds **JSON only**: what Angel Engine needs to list, install and load a character.
 It never holds art, rigs, voices, music or model weights, and a CI check refuses any such file.
 
