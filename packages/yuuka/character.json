@@ -56,15 +56,60 @@
       "placeholder": "Message Yuuka",
       "empty": "Text Yuuka on MomoTalk. She answers like a text, without speaking.",
       "style": {
-        "header": "#F78FA7",
+        "header": "#FC96AB",
         "header_text": "#FFFFFF",
-        "background": "#EEF2F6",
+        "background": "#FFFFFF",
+        "list": "#F3F7F8",
+        "list_active": "#E1E7EC",
+        "name": "#2A323E",
+        "muted": "#87929E",
         "her_bubble": "#4C5B6F",
         "her_text": "#FFFFFF",
-        "my_bubble": "#4A8AD8",
-        "my_text": "#FFFFFF"
+        "my_bubble": "#4A8AC6",
+        "my_text": "#FFFFFF",
+        "badge": "#FF4216",
+        "reply": "#E2EDF1",
+        "reply_border": "#CDD3DC",
+        "reply_stripe": "#3493F9",
+        "field_border": "#DCE5EC",
+        "focus": "#FFB342"
       },
-      "_about": "MomoTalk is Blue Archive's messenger; this is the engine's messenger dock in its colours (no game art)."
+      "_about": "MomoTalk is Blue Archive's messenger; this is the engine's messenger dock in its colours (no game art).",
+      "reply_title": "Reply"
+    },
+    {
+      "type": "ledger",
+      "id": "seminar_ledger",
+      "title": "Seminar Ledger",
+      "icon": "ledger",
+      "currency": "¥",
+      "budget": 30000,
+      "hello": "[warm 0.3] 今月の支出、ちゃんと記録してくださいね、先生。",
+      "lines": {
+        "fine": [
+          "[warm 0.4] はい、記録しました。この調子でお願いしますね。",
+          "[warm 0.35] ちゃんと記録してくれて、助かります。",
+          "[confident 0.4] 今月は順調ですね。"
+        ],
+        "careful": [
+          "[concerned 0.4] もう予算の半分を超えましたよ、先生。",
+          "[concerned 0.35] 少しペースが早いですね……気をつけてください。"
+        ],
+        "near": [
+          "[stern 0.45] 先生、予算ギリギリです。これ以上は買わないでくださいね。",
+          "[concerned 0.45] あと少しで予算オーバーですよ……本当に必要ですか？"
+        ],
+        "over": [
+          "[stern 0.5] 予算オーバーです！……まったく、先生はいつもこうなんですから。",
+          "[frustrated 0.45] また使いすぎです！今月の残りは節約ですからね。"
+        ]
+      },
+      "style": {
+        "header": "#3E8BE8",
+        "header_text": "#FFFFFF",
+        "background": "#EEF2F6"
+      },
+      "_about": "She is Seminar's treasurer: an expense book in the engine's ledger dock; her comments are her own lines, in her voice."
     }
   ],
   "variant": "Normal",
