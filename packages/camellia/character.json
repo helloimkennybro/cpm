@@ -1,6 +1,7 @@
 {
   "_about": "Camellia (椿): a Wuthering Waves character as a Live2D Cubism model (fan-made, by shibutani), the first character that is not preinstalled. The rig is a model3.json set (rig/), driven by engine/rig/vtuber.py; see docs/CUBISM.md. NO LICENCE came with this model: it stays on this machine and is not redistributed.",
   "id": "camellia",
+  "adult": true,
   "name": "Camellia",
   "full_name": "Camellia (椿)",
   "persona": {
@@ -204,7 +205,20 @@
     },
     "blink_on_state": 0.15,
     "blink_on_ack": 0.2,
-    "blink_on_cursor": 0.2
+    "blink_on_cursor": 0.2,
+    "bounce": {
+      "_about": "A chest poke (touch place 'chest'): a push on her model's own chest physics (physics3.json 胸部X / 胸部Y), which swing it out and settle it as the creator tuned them. Adult characters only.",
+      "y": [
+        "Param8",
+        "Param9"
+      ],
+      "x": [
+        "Param6",
+        "Param7"
+      ],
+      "kick": 1.5,
+      "side": 0.35
+    }
   },
   "touch": {
     "VOICE_FACE": {

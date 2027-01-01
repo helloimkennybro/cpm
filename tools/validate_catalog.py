@@ -114,6 +114,13 @@ def validate(root=ROOT, catalog=None):
             cj = load(os.path.join(folder, 'character.json'))
             if cj.get('id') and cj['id'] != cid:
                 errs.append('%s: character.json id is %r' % (cid, cj['id']))
+            chesty = [w for w, on in (('a "chest" section (chest physics)', 'chest' in cj),
+                                      ('vtuber.bounce (chest physics)', 'bounce' in (cj.get('vtuber') or {})),
+                                      ('the touch place "chest"', 'chest' in ((cj.get('touch') or {}).get('PLACES') or ())))
+                      if on]
+            if chesty and cj.get('adult') is not True:
+                errs.append('%s: has %s but is not marked "adult": true (chest physics and chest touch are for adult characters only)'
+                            % (cid, ', '.join(chesty)))
         except (OSError, ValueError) as ex:
             errs.append('%s: character.json unreadable (%s)' % (cid, ex))
         ap = os.path.join(folder, 'assets.json')
